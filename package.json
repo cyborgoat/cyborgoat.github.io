@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "next dev --turbopack",
     "build": "next build",
-    "lint": "eslint ."
+    "lint": "eslint .",
+    "pages:deploy": "npm run build && wrangler pages deploy out --project-name=cyborgoat"
   },
   "dependencies": {
     "@radix-ui/react-avatar": "^1.2.6",

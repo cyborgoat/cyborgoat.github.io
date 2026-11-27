@@ -1,6 +1,6 @@
-export const siteUrl = "https://cyborgoat.github.io";
+export const siteUrl = "https://www.cyborgoat.com";
 export const rssPath = "/rss.xml";
-export const weeklyFrontierUrl = "https://www.cyborgoat.com/weekly-frontier/";
+export const weeklyFrontierUrl = "https://weekly-frontier.cyborgoat.com/";
 
 export const profile = {
     name: "Junxiao Guo",

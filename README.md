@@ -11,7 +11,7 @@ Here are some of my projects. Check out their repositories for more details!
 
 ## About Me
 
-I'm passionate about leveraging technology to build innovative solutions. You can find more about my work and thoughts on my [personal website/portfolio](https://cyborgoat.github.io/) and [blog](https://cyborgoat.github.io/blog).
+I'm passionate about leveraging technology to build innovative solutions. You can find more about my work and thoughts on my [personal website/portfolio](https://www.cyborgoat.com/) and [blog](https://www.cyborgoat.com/blog).
 
 ## Get in Touch
 
