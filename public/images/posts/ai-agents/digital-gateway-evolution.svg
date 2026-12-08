@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 270" width="900" height="270" role="img" aria-labelledby="gw-title gw-desc">
+  <title id="gw-title">Evolution of the Digital Gateway (1990s to 2026+)</title>
+  <desc id="gw-desc">Minimalist black-and-white five-era progression from Operating Systems in the 1990s to Personal Agents in 2026 onward.</desc>
+
+  <rect width="900" height="270" fill="#FFFFFF"/>
+
+  <!-- Header -->
+  <line x1="36" y1="30" x2="864" y2="30" stroke="#111111" stroke-width="2"/>
+  <text x="36" y="54" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" letter-spacing="1.8">PLATFORM SHIFT · 1990s – 2026+</text>
+  <text x="36" y="82" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="700">Evolution of the Digital Gateway</text>
+  <line x1="36" y1="100" x2="864" y2="100" stroke="#E4E4E7" stroke-width="1"/>
+
+  <!-- Era 1: 1990s -->
+  <text x="36" y="132" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700">1990s</text>
+  <text x="36" y="160" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700">Operating</text>
+  <text x="36" y="180" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700">System</text>
+  <text x="36" y="210" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5">Gateway to</text>
+  <text x="36" y="226" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5">computer resources</text>
+
+  <line x1="194" y1="122" x2="194" y2="236" stroke="#E4E4E7" stroke-width="1"/>
+
+  <!-- Era 2: 2000s -->
+  <text x="212" y="132" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700">2000s</text>
+  <text x="212" y="160" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700">Search</text>
+  <text x="212" y="180" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700">Engine</text>
+  <text x="212" y="210" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5">Gateway to</text>
+  <text x="212" y="226" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5">information</text>
+
+  <line x1="364" y1="122" x2="364" y2="236" stroke="#E4E4E7" stroke-width="1"/>
+
+  <!-- Era 3: 2010s -->
+  <text x="382" y="132" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700">2010s</text>
+  <text x="382" y="160" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700">Mobile</text>
+  <text x="382" y="180" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700">Ecosystem</text>
+  <text x="382" y="210" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5">Gateway to</text>
+  <text x="382" y="226" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5">digital services</text>
+
+  <line x1="534" y1="122" x2="534" y2="236" stroke="#E4E4E7" stroke-width="1"/>
+
+  <!-- Era 4: 2020-2025 -->
+  <text x="552" y="132" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700">2020 – 2025</text>
+  <text x="552" y="160" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700">AI</text>
+  <text x="552" y="180" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700">Chatbot</text>
+  <text x="552" y="210" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5">Gateway to</text>
+  <text x="552" y="226" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5">on-demand intelligence</text>
+
+  <!-- Era 5: 2026+ (Inverted Monochrome Emphasis Block) -->
+  <rect x="700" y="114" width="164" height="132" rx="4" fill="#111111"/>
+  <text x="716" y="138" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="700" letter-spacing="0.8">2026 ONWARD</text>
+  <text x="716" y="166" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="700">Personal</text>
+  <text x="716" y="186" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="700">Agent</text>
+  <text x="716" y="214" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5">Gateway to actions</text>
+  <text x="716" y="230" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5">&amp; decisions</text>
+</svg>

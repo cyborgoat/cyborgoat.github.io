@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 660" width="760" height="660" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">2026 Always-On Personal AI Agent Convergence Timeline</title>
+  <desc id="tl-desc">Vertical timeline showing seven major launches and expansions between May and December 2026 across Google, xAI, Meta, OpenAI, and Anthropic.</desc>
+
+  <rect width="760" height="660" fill="#FFFFFF"/>
+
+  <!-- Editorial Header -->
+  <line x1="40" y1="36" x2="720" y2="36" stroke="#111111" stroke-width="2"/>
+  <text x="40" y="60" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" letter-spacing="1.8">TIMELINE · MAY – DECEMBER 2026</text>
+  <text x="40" y="90" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="700">Six Months That Redefined Personal AI</text>
+  <line x1="40" y1="108" x2="720" y2="108" stroke="#E4E4E7" stroke-width="1"/>
+
+  <!-- Vertical Spine -->
+  <line x1="168" y1="138" x2="168" y2="594" stroke="#D4D4D8" stroke-width="1.5"/>
+
+  <!-- Row 1: May 19 -->
+  <text x="144" y="150" text-anchor="end" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">May 19</text>
+  <text x="144" y="167" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Google</text>
+  <circle cx="168" cy="146" r="5" fill="#111111"/>
+  <text x="196" y="150" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700">Gemini Spark</text>
+  <text x="306" y="150" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">· Google I/O</text>
+  <text x="196" y="170" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">24/7 cloud VM agent across Workspace and Chrome (later folded into Gemini Tasks).</text>
+  <line x1="196" y1="190" x2="720" y2="190" stroke="#F4F4F5" stroke-width="1"/>
+
+  <!-- Row 2: Aug 11 -->
+  <text x="144" y="220" text-anchor="end" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">Aug 11</text>
+  <text x="144" y="237" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">xAI</text>
+  <circle cx="168" cy="216" r="5" fill="#111111"/>
+  <text x="196" y="220" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700">Grok Bot</text>
+  <text x="270" y="220" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">· Launch</text>
+  <text x="196" y="240" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">Managed Linux cloud computers with API-free web automation and multi-bot rosters.</text>
+  <line x1="196" y1="260" x2="720" y2="260" stroke="#F4F4F5" stroke-width="1"/>
+
+  <!-- Row 3: Sep 8 -->
+  <text x="144" y="290" text-anchor="end" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">Sep 8</text>
+  <text x="144" y="307" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Meta</text>
+  <circle cx="168" cy="286" r="5" fill="#111111"/>
+  <text x="196" y="290" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700">Meta Muse</text>
+  <text x="284" y="290" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">· U.S. Launch</text>
+  <text x="196" y="310" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">Consumer personal agent inside an isolated Secure VM guarded by Sentinel monitoring.</text>
+  <line x1="196" y1="330" x2="720" y2="330" stroke="#F4F4F5" stroke-width="1"/>
+
+  <!-- Row 4: Sep 29 -->
+  <text x="144" y="360" text-anchor="end" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">Sep 29</text>
+  <text x="144" y="377" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">OpenAI</text>
+  <circle cx="168" cy="356" r="5" fill="#111111"/>
+  <text x="196" y="360" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700">OpenAI Dots</text>
+  <text x="300" y="360" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">· DevDay</text>
+  <text x="196" y="380" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">Persistent background agents inside ChatGPT for ongoing research, tracking, and tasks.</text>
+  <line x1="196" y1="400" x2="720" y2="400" stroke="#F4F4F5" stroke-width="1"/>
+
+  <!-- Row 5: Oct 21 -->
+  <text x="144" y="430" text-anchor="end" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">Oct 21</text>
+  <text x="144" y="447" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Anthropic</text>
+  <circle cx="168" cy="426" r="5" fill="#111111"/>
+  <text x="196" y="430" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700">Claude Duet</text>
+  <text x="296" y="430" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">· Research Preview</text>
+  <text x="196" y="450" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">Proactive chief of staff powered by Opus 5.5 with morning briefs and strict HITL gates.</text>
+  <line x1="196" y1="470" x2="720" y2="470" stroke="#F4F4F5" stroke-width="1"/>
+
+  <!-- Row 6: Dec 2 -->
+  <text x="144" y="500" text-anchor="end" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">Dec 2</text>
+  <text x="144" y="517" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">OpenAI</text>
+  <circle cx="168" cy="496" r="5" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <text x="196" y="500" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700">Dots Global Expansion</text>
+  <text x="196" y="520" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">Rolled out worldwide to ChatGPT Plus, EEA/UK/Switzerland, Business, and Enterprise.</text>
+  <line x1="196" y1="540" x2="720" y2="540" stroke="#F4F4F5" stroke-width="1"/>
+
+  <!-- Row 7: Dec 7 -->
+  <text x="144" y="570" text-anchor="end" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">Dec 7</text>
+  <text x="144" y="587" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Meta</text>
+  <circle cx="168" cy="566" r="5" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
+  <text x="196" y="570" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700">Muse EU Rollout</text>
+  <text x="196" y="590" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">Expanded across the European Union following the U.S. release of Muse Charm hardware.</text>
+
+  <!-- Footer -->
+  <line x1="40" y1="622" x2="720" y2="622" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="40" y="642" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Solid dots mark initial product launches; hollow dots mark major regional or tier expansions.</text>
+</svg>
