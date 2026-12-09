@@ -6,7 +6,7 @@
 
   <!-- Header -->
   <line x1="40" y1="32" x2="840" y2="32" stroke="#111111" stroke-width="2"/>
-  <text x="40" y="56" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" letter-spacing="1.8">COMPETITIVE ARCHITECTURE MAP · LATE 2026</text>
+  <text x="40" y="56" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">Competitive Landscape (Late 2026)</text>
   <text x="40" y="84" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="700">Same Destination, Five Different Moats</text>
 
   <!-- Subtle Quadrant Crosshair (No Outer Box) -->
@@ -56,5 +56,5 @@
 
   <!-- Footer Hairline -->
   <line x1="40" y1="468" x2="840" y2="468" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="440" y="490" text-anchor="middle" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600">SHARED SUBSTRATE:  Dedicated Cloud VM  ·  Asynchronous Event Loop  ·  HITL Approval Gates  ·  Bundled Compute</text>
+  <text x="440" y="490" text-anchor="middle" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600">Shared substrate: Dedicated Cloud VM, Asynchronous Event Loop, HITL Approval Gates, Bundled Compute</text>
 </svg>

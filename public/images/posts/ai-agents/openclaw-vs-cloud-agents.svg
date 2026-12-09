@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" role="img" aria-labelledby="oc-title oc-desc">
+  <title id="oc-title">From Local DIY Agents to Managed Cloud VMs</title>
+  <desc id="oc-desc">Architectural comparison between early 2026 local self-hosted agents like OpenClaw and mid-to-late 2026 managed cloud-VM personal agents from frontier labs.</desc>
+
+  <rect width="760" height="400" fill="#FFFFFF"/>
+
+  <!-- Editorial Header -->
+  <line x1="40" y1="32" x2="720" y2="32" stroke="#111111" stroke-width="2"/>
+  <text x="40" y="54" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">2026 Architecture Shift</text>
+  <text x="40" y="82" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="700">Why the Always-On Wave Moved From Local DIY to Cloud VMs</text>
+  <line x1="40" y1="98" x2="720" y2="98" stroke="#E4E4E7" stroke-width="1"/>
+
+  <!-- Left Column: Local DIY (OpenClaw) -->
+  <rect x="40" y="118" width="322" height="236" rx="4" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="58" y="144" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500">Early 2026 — Open-source catalyst</text>
+  <text x="58" y="168" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700">Local DIY (OpenClaw)</text>
+  <line x1="58" y1="180" x2="344" y2="180" stroke="#E4E4E7" stroke-width="1"/>
+
+  <text x="58" y="203" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700">Runtime</text>
+  <text x="58" y="219" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">Self-hosted daemon on your Mac, PC, or VPS</text>
+
+  <text x="58" y="245" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700">Security Boundary</text>
+  <text x="58" y="261" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">Direct OS/shell access; unvetted skill risks</text>
+
+  <text x="58" y="287" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700">Economics</text>
+  <text x="58" y="303" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">Raw per-token API burn on 24/7 polling</text>
+
+  <text x="58" y="329" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600">Result: Proved demand, stalled at setup &amp; trust</text>
+
+  <!-- Arrow Between Columns -->
+  <line x1="370" y1="236" x2="388" y2="236" stroke="#111111" stroke-width="1.5"/>
+  <polygon points="386,231 395,236 386,241" fill="#111111"/>
+
+  <!-- Right Column: Managed Cloud VM (Frontier Labs) -->
+  <rect x="398" y="118" width="322" height="236" rx="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
+  <text x="416" y="144" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500">May–Dec 2026 — Frontier labs</text>
+  <text x="416" y="168" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700">Managed Cloud VM Agents</text>
+  <line x1="416" y1="180" x2="702" y2="180" stroke="#E4E4E7" stroke-width="1"/>
+
+  <text x="416" y="203" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700">Runtime</text>
+  <text x="416" y="219" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">Dedicated, zero-setup cloud VM per user</text>
+
+  <text x="416" y="245" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700">Security Boundary</text>
+  <text x="416" y="261" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">Sandboxed VMs, HITL gates &amp; verifier agents</text>
+
+  <text x="416" y="287" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700">Economics</text>
+  <text x="416" y="303" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">Bundled into flat subscriptions + tiered triage</text>
+
+  <text x="416" y="329" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600">Result: Mainstream UX, new vendor lock-in</text>
+
+  <!-- Footer -->
+  <line x1="40" y1="370" x2="720" y2="370" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="40" y="388" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">OpenClaw validated the always-on messaging form factor; managed cloud runtimes solved the ops and security barrier.</text>
+</svg>

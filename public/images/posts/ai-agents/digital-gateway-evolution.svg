@@ -6,7 +6,7 @@
 
   <!-- Header -->
   <line x1="36" y1="30" x2="864" y2="30" stroke="#111111" stroke-width="2"/>
-  <text x="36" y="54" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" letter-spacing="1.8">PLATFORM SHIFT · 1990s – 2026+</text>
+  <text x="36" y="54" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">Platform Shift (1990s–2026+)</text>
   <text x="36" y="82" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="700">Evolution of the Digital Gateway</text>
   <line x1="36" y1="100" x2="864" y2="100" stroke="#E4E4E7" stroke-width="1"/>
 
