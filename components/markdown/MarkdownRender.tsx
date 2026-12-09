@@ -70,8 +70,22 @@ export default function MarkdownRender({content}: MarkdownRenderProps) {
                 </a>
             );
         },
-        img({src, alt}) {
+        img({src, alt, width, height, style, className}) {
             const srcString = typeof src === 'string' ? src : "";
+            const numWidth = typeof width === 'number' ? width : typeof width === 'string' ? parseInt(width, 10) : NaN;
+            const numHeight = typeof height === 'number' ? height : typeof height === 'string' ? parseInt(height, 10) : NaN;
+            if ((!Number.isNaN(numWidth) && numWidth <= 64) || (!Number.isNaN(numHeight) && numHeight <= 64)) {
+                return (
+                    <img
+                        src={srcString}
+                        alt={alt || ""}
+                        width={width}
+                        height={height}
+                        style={style}
+                        className={className || "inline-block align-text-bottom mr-1.5 rounded-[3px]"}
+                    />
+                );
+            }
             return (
                 <figure className="my-4">
                     <MarkdownMedia src={srcString} alt={alt || ""}/>

@@ -1,96 +1,70 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 800" width="760" height="800" role="img" aria-labelledby="tl-title tl-desc">
-  <title id="tl-title">2026 Always-On Personal AI Agent Convergence Timeline</title>
-  <desc id="tl-desc">Vertical timeline showing the January 2026 OpenClaw open-source catalyst followed by seven major launches and expansions between May and December 2026 across Google, xAI, Meta, OpenAI, and Anthropic.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 240" width="840" height="240" role="img" aria-labelledby="tl-title tl-desc">
+  <title id="tl-title">2026 Always-On Personal AI Agent Timeline</title>
+  <desc id="tl-desc">Horizontal proportional timeline of 2026 personal AI launches from OpenClaw in January through five frontier labs between May and December.</desc>
 
-  <rect width="760" height="800" fill="#FFFFFF"/>
+  <rect width="840" height="240" rx="8" fill="#FFFAF2" stroke="#DDCEBB" stroke-width="1"/>
 
-  <!-- Editorial Header -->
-  <line x1="40" y1="36" x2="720" y2="36" stroke="#111111" stroke-width="2"/>
-  <text x="40" y="60" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">January – December 2026</text>
-  <text x="40" y="90" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="700">The Year Personal AI Went Always-On</text>
-  <line x1="40" y1="108" x2="720" y2="108" stroke="#E4E4E7" stroke-width="1"/>
+  <!-- Subtle month ticks -->
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#A58B76">
+    <text x="56" y="220" text-anchor="middle">Jan</text>
+    <text x="184" y="220" text-anchor="middle">Mar</text>
+    <text x="312" y="220" text-anchor="middle">May</text>
+    <text x="440" y="220" text-anchor="middle">Jul</text>
+    <text x="568" y="220" text-anchor="middle">Sep</text>
+    <text x="696" y="220" text-anchor="middle">Nov</text>
+    <text x="776" y="220" text-anchor="middle">Dec</text>
+  </g>
 
-  <!-- Vertical Spine -->
-  <line x1="168" y1="138" x2="168" y2="734" stroke="#D4D4D8" stroke-width="1.5"/>
+  <!-- Main horizontal axis -->
+  <line x1="48" y1="120" x2="792" y2="120" stroke="#DDCEBB" stroke-width="2"/>
+  <!-- Frontier wave highlight segment (May - Dec) -->
+  <line x1="336" y1="120" x2="770" y2="120" stroke="#854925" stroke-width="2.5"/>
 
-  <!-- Catalyst Row 1: Late Jan -->
-  <text x="144" y="150" text-anchor="end" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">Jan 25–30</text>
-  <text x="144" y="167" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Open Source</text>
-  <rect x="163" y="141" width="10" height="10" transform="rotate(45 168 146)" fill="#111111"/>
-  <text x="196" y="150" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700">OpenClaw Goes Viral</text>
-  <text x="364" y="150" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">(Catalyst)</text>
-  <text x="196" y="170" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">Self-hosted local agent hits 100k+ GitHub stars in days, proving demand for 24/7 chat AI.</text>
-  <line x1="196" y1="190" x2="720" y2="190" stroke="#F4F4F5" stroke-width="1"/>
+  <!-- Jan 25: OpenClaw (above) -->
+  <line x1="78" y1="112" x2="78" y2="74" stroke="#A58B76" stroke-width="1" stroke-dasharray="2 2"/>
+  <rect x="73" y="115" width="10" height="10" transform="rotate(45 78 120)" fill="#685245"/>
+  <text x="78" y="46" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#2B1C15">OpenClaw</text>
+  <text x="78" y="62" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#685245">Jan 25 (Open source)</text>
 
-  <!-- Catalyst Row 2: Feb 14 -->
-  <text x="144" y="220" text-anchor="end" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">Feb 14</text>
-  <text x="144" y="237" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">OpenClaw</text>
-  <rect x="163" y="211" width="10" height="10" transform="rotate(45 168 216)" fill="#FFFFFF" stroke="#111111" stroke-width="1.8"/>
-  <text x="196" y="220" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700">Creator Joins OpenAI; Security Fallout Begins</text>
-  <text x="196" y="240" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">Peter Steinberger moves to OpenAI as exposed instances and malicious skills cool DIY hype.</text>
-  <line x1="196" y1="260" x2="720" y2="260" stroke="#E4E4E7" stroke-width="1" stroke-dasharray="4 4"/>
+  <!-- Feb 14: Steinberger -> OpenAI (below) -->
+  <line x1="126" y1="128" x2="126" y2="156" stroke="#A58B76" stroke-width="1" stroke-dasharray="2 2"/>
+  <rect x="122" y="116" width="8" height="8" transform="rotate(45 126 120)" fill="#FFFAF2" stroke="#685245" stroke-width="1.5"/>
+  <text x="126" y="172" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#2B1C15">Creator to OpenAI</text>
+  <text x="126" y="187" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#685245">Feb 14</text>
 
-  <!-- Row 3: May 19 -->
-  <text x="144" y="290" text-anchor="end" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">May 19</text>
-  <text x="144" y="307" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Google</text>
-  <circle cx="168" cy="286" r="5" fill="#111111"/>
-  <text x="196" y="290" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700">Gemini Spark</text>
-  <text x="306" y="290" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">(Google I/O)</text>
-  <text x="196" y="310" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">24/7 cloud VM agent across Workspace and Chrome (later folded into Gemini Tasks).</text>
-  <line x1="196" y1="330" x2="720" y2="330" stroke="#F4F4F5" stroke-width="1"/>
+  <!-- May 19: Gemini Spark (above) -->
+  <line x1="336" y1="112" x2="336" y2="74" stroke="#854925" stroke-width="1"/>
+  <circle cx="336" cy="120" r="5" fill="#854925"/>
+  <text x="336" y="46" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#2B1C15">Gemini Spark</text>
+  <text x="336" y="62" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#685245">May 19 (Google)</text>
 
-  <!-- Row 4: Aug 11 -->
-  <text x="144" y="360" text-anchor="end" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">Aug 11</text>
-  <text x="144" y="377" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">xAI</text>
-  <circle cx="168" cy="356" r="5" fill="#111111"/>
-  <text x="196" y="360" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700">Grok Bot</text>
-  <text x="270" y="360" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">(Launch)</text>
-  <text x="196" y="380" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">Managed Linux cloud computers with API-free web automation and multi-bot rosters.</text>
-  <line x1="196" y1="400" x2="720" y2="400" stroke="#F4F4F5" stroke-width="1"/>
+  <!-- Aug 11: Grok Bot (below) -->
+  <line x1="496" y1="128" x2="496" y2="156" stroke="#854925" stroke-width="1"/>
+  <circle cx="496" cy="120" r="5" fill="#854925"/>
+  <text x="496" y="172" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#2B1C15">Grok Bot</text>
+  <text x="496" y="187" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#685245">Aug 11 (xAI)</text>
 
-  <!-- Row 5: Sep 8 -->
-  <text x="144" y="430" text-anchor="end" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">Sep 8</text>
-  <text x="144" y="447" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Meta</text>
-  <circle cx="168" cy="426" r="5" fill="#111111"/>
-  <text x="196" y="430" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700">Meta Muse</text>
-  <text x="284" y="430" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">(U.S. Launch)</text>
-  <text x="196" y="450" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">Consumer personal agent inside an isolated Secure VM guarded by Sentinel monitoring.</text>
-  <line x1="196" y1="470" x2="720" y2="470" stroke="#F4F4F5" stroke-width="1"/>
+  <!-- Sep 8: Meta Muse (above) -->
+  <line x1="560" y1="112" x2="560" y2="74" stroke="#854925" stroke-width="1"/>
+  <circle cx="560" cy="120" r="5" fill="#854925"/>
+  <text x="560" y="46" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#2B1C15">Meta Muse</text>
+  <text x="560" y="62" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#685245">Sep 8 (Meta)</text>
 
-  <!-- Row 6: Sep 29 -->
-  <text x="144" y="500" text-anchor="end" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">Sep 29</text>
-  <text x="144" y="517" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">OpenAI</text>
-  <circle cx="168" cy="496" r="5" fill="#111111"/>
-  <text x="196" y="500" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700">OpenAI Dots</text>
-  <text x="300" y="500" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">(DevDay)</text>
-  <text x="196" y="520" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">Persistent background agents inside ChatGPT for ongoing research, tracking, and tasks.</text>
-  <line x1="196" y1="540" x2="720" y2="540" stroke="#F4F4F5" stroke-width="1"/>
+  <!-- Sep 29: OpenAI Dots (below) -->
+  <line x1="612" y1="128" x2="612" y2="156" stroke="#854925" stroke-width="1"/>
+  <circle cx="612" cy="120" r="5" fill="#854925"/>
+  <text x="612" y="172" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#2B1C15">OpenAI Dots</text>
+  <text x="612" y="187" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#685245">Sep 29 (OpenAI)</text>
 
-  <!-- Row 7: Oct 21 -->
-  <text x="144" y="570" text-anchor="end" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">Oct 21</text>
-  <text x="144" y="587" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Anthropic</text>
-  <circle cx="168" cy="566" r="5" fill="#111111"/>
-  <text x="196" y="570" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700">Claude Duet</text>
-  <text x="296" y="570" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">(Research Preview)</text>
-  <text x="196" y="590" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">Proactive chief of staff powered by Opus 5.5 with morning briefs and strict HITL gates.</text>
-  <line x1="196" y1="610" x2="720" y2="610" stroke="#F4F4F5" stroke-width="1"/>
+  <!-- Oct 21: Claude Duet (above) -->
+  <line x1="664" y1="112" x2="664" y2="74" stroke="#854925" stroke-width="1"/>
+  <circle cx="664" cy="120" r="5" fill="#854925"/>
+  <text x="664" y="46" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#2B1C15">Claude Duet</text>
+  <text x="664" y="62" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#685245">Oct 21 (Anthropic)</text>
 
-  <!-- Row 8: Dec 2 -->
-  <text x="144" y="640" text-anchor="end" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">Dec 2</text>
-  <text x="144" y="657" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">OpenAI</text>
-  <circle cx="168" cy="636" r="5" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
-  <text x="196" y="640" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700">Dots Global Expansion</text>
-  <text x="196" y="660" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">Rolled out worldwide to ChatGPT Plus, EEA/UK/Switzerland, Business, and Enterprise.</text>
-  <line x1="196" y1="680" x2="720" y2="680" stroke="#F4F4F5" stroke-width="1"/>
-
-  <!-- Row 9: Dec 7 -->
-  <text x="144" y="710" text-anchor="end" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700">Dec 7</text>
-  <text x="144" y="727" text-anchor="end" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Meta</text>
-  <circle cx="168" cy="706" r="5" fill="#FFFFFF" stroke="#111111" stroke-width="2"/>
-  <text x="196" y="710" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700">Muse EU Rollout</text>
-  <text x="196" y="730" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">Expanded across the European Union following the U.S. release of Muse Charm hardware.</text>
-
-  <!-- Footer -->
-  <line x1="40" y1="762" x2="720" y2="762" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="40" y="782" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Diamonds mark the open-source catalyst; solid dots mark frontier launches; hollow dots mark expansions.</text>
+  <!-- Dec 2-7: Global Expansions (below) -->
+  <line x1="762" y1="128" x2="762" y2="156" stroke="#854925" stroke-width="1"/>
+  <circle cx="762" cy="120" r="5" fill="#FFFAF2" stroke="#854925" stroke-width="2"/>
+  <text x="752" y="172" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#2B1C15">Dots Global &amp; Muse EU</text>
+  <text x="752" y="187" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#685245">Dec 2–7</text>
 </svg>
