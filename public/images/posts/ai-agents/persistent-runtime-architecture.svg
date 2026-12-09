@@ -1,86 +1,84 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 465" width="920" height="465" role="img" aria-labelledby="arch-title arch-desc">
-  <title id="arch-title">Anatomy of a Persistent Intelligence Runtime</title>
-  <desc id="arch-desc">Minimalist monochrome four-stage architecture diagram showing how an always-on personal AI agent ingests events, filters noise via lightweight triage, invokes frontier reasoning and memory, and executes safely inside an isolated cloud VM with human-in-the-loop governance.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 350" width="880" height="350" role="img" aria-labelledby="rt-title rt-desc">
+  <title id="rt-title">Anatomy of a Persistent Intelligence Runtime</title>
+  <desc id="rt-desc">Four-stage horizontal pipeline showing Event Inbox, Triage Router, Cognitive Core, and Sandbox and Trust with a continuous feedback loop.</desc>
+
   <defs>
-    <marker id="arr-dark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#111111"/>
+    <marker id="arr-brand" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#854925"/>
     </marker>
-    <marker id="arr-gray" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
-      <path d="M 0 1 L 10 5 L 0 9 z" fill="#71717A"/>
+    <marker id="arr-muted" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#A58B76"/>
     </marker>
   </defs>
 
-  <rect width="920" height="465" fill="#FFFFFF"/>
+  <rect width="880" height="350" rx="8" fill="#FFFAF2" stroke="#DDCEBB" stroke-width="1"/>
 
-  <!-- Editorial Header -->
-  <line x1="36" y1="32" x2="884" y2="32" stroke="#111111" stroke-width="2"/>
-  <text x="36" y="56" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="500">Generation IV System Architecture</text>
-  <text x="36" y="84" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="700">Anatomy of a Persistent Intelligence Runtime</text>
-  <line x1="36" y1="102" x2="884" y2="102" stroke="#E4E4E7" stroke-width="1"/>
+  <!-- Stage 1: Event Inbox -->
+  <rect x="26" y="24" width="184" height="218" rx="6" fill="#F8F2E8" stroke="#DDCEBB" stroke-width="1"/>
+  <text x="40" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#854925">1. Event Inbox</text>
+  <text x="40" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#2B1C15">Async Triggers</text>
+  <line x1="40" y1="84" x2="196" y2="84" stroke="#DDCEBB" stroke-width="1"/>
+  <text x="40" y="108" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#685245">Email &amp; messages</text>
+  <text x="40" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#685245">Calendar &amp; cron</text>
+  <text x="40" y="152" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#685245">SaaS webhooks</text>
+  <text x="40" y="174" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#685245">Background heartbeat</text>
+  <text x="40" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#A58B76">Continuous 24/7 ingestion</text>
 
-  <!-- Column 1: Event Inbox -->
-  <text x="36" y="130" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600">1. Event Inbox</text>
-  <text x="36" y="156" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">Asynchronous Triggers</text>
-  <text x="36" y="184" fill="#3F3F46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">— Email &amp; messages</text>
-  <text x="36" y="208" fill="#3F3F46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">— Calendar &amp; cron</text>
-  <text x="36" y="232" fill="#3F3F46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">— SaaS webhooks</text>
-  <text x="36" y="256" fill="#3F3F46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5">— Background heartbeat</text>
-  <text x="36" y="294" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Continuous 24/7 ingestion</text>
+  <!-- Arrow 1 -> 2 -->
+  <line x1="214" y1="126" x2="234" y2="126" stroke="#854925" stroke-width="1.5" marker-end="url(#arr-brand)"/>
 
-  <!-- Divider & Arrow 1 -> 2 -->
-  <line x1="224" y1="120" x2="224" y2="332" stroke="#F4F4F5" stroke-width="1"/>
-  <line x1="208" y1="206" x2="238" y2="206" stroke="#111111" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+  <!-- Stage 2: Triage Router -->
+  <rect x="240" y="24" width="184" height="218" rx="6" fill="#F8F2E8" stroke="#DDCEBB" stroke-width="1"/>
+  <text x="254" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#854925">2. Triage Router</text>
+  <text x="254" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#2B1C15">Lightweight Filter</text>
+  <line x1="254" y1="84" x2="410" y2="84" stroke="#DDCEBB" stroke-width="1"/>
+  <text x="254" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">Deterministic rules and</text>
+  <text x="254" y="122" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">small classifiers gate wakeups.</text>
 
-  <!-- Column 2: Triage Router -->
-  <text x="252" y="130" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600">2. Triage Router</text>
-  <text x="252" y="156" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">Lightweight Filtering</text>
-  <text x="252" y="182" fill="#3F3F46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">Deterministic rules &amp; small</text>
-  <text x="252" y="199" fill="#3F3F46" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">classifiers gate wakeups.</text>
+  <rect x="254" y="140" width="156" height="54" rx="5" fill="#EDE0CF"/>
+  <text x="266" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#2B1C15">~90% noise dropped</text>
+  <text x="266" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#685245">Silent state update only</text>
 
-  <rect x="252" y="222" width="166" height="58" rx="4" fill="#F4F4F5"/>
-  <text x="264" y="245" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700">~90% Noise Dropped</text>
-  <text x="264" y="264" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Silent state update only</text>
+  <text x="254" y="220" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#A58B76">Controls idle compute burn</text>
 
-  <text x="252" y="302" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Controls idle compute burn</text>
+  <!-- Arrow 2 -> 3 -->
+  <line x1="428" y1="126" x2="448" y2="126" stroke="#854925" stroke-width="1.5" marker-end="url(#arr-brand)"/>
 
-  <!-- Divider & Arrow 2 -> 3 -->
-  <line x1="436" y1="120" x2="436" y2="332" stroke="#F4F4F5" stroke-width="1"/>
-  <line x1="422" y1="186" x2="452" y2="186" stroke="#111111" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+  <!-- Stage 3: Cognitive Core -->
+  <rect x="454" y="24" width="188" height="218" rx="6" fill="#F8F2E8" stroke="#DDCEBB" stroke-width="1"/>
+  <text x="468" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#854925">3. Cognitive Core</text>
 
-  <!-- Column 3: Cognitive Core -->
-  <text x="464" y="130" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600">3. Cognitive Core</text>
-  <rect x="464" y="144" width="184" height="76" rx="4" fill="#111111"/>
-  <text x="478" y="168" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="700">Frontier Reasoning</text>
-  <text x="478" y="187" fill="#D4D4D8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Selective high-IQ wakeup</text>
-  <text x="478" y="204" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5">Planning, judgment, synthesis</text>
+  <rect x="468" y="62" width="160" height="68" rx="5" fill="#3A271D"/>
+  <text x="480" y="84" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#FFFAF2">Frontier Reasoning</text>
+  <text x="480" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#DDCEBB">Selective high-IQ wakeup</text>
+  <text x="480" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#A58B76">Planning, judgment, synthesis</text>
 
-  <text x="464" y="246" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13.5" font-weight="700">Persistent Memory</text>
-  <text x="464" y="266" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5">Personal graph &amp; account state</text>
-  <text x="464" y="284" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5">Long-horizon goals &amp; skills</text>
-  <text x="464" y="302" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5">Interruption calibration</text>
+  <text x="468" y="154" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="700" fill="#2B1C15">Persistent Memory</text>
+  <text x="468" y="174" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">Personal graph &amp; account state</text>
+  <text x="468" y="192" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">Long-horizon goals &amp; skills</text>
+  <text x="468" y="210" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">Interruption calibration</text>
 
-  <!-- Divider & Arrow 3 -> 4 -->
-  <line x1="666" y1="120" x2="666" y2="332" stroke="#F4F4F5" stroke-width="1"/>
-  <line x1="652" y1="186" x2="682" y2="186" stroke="#111111" stroke-width="1.5" marker-end="url(#arr-dark)"/>
+  <!-- Arrow 3 -> 4 -->
+  <line x1="646" y1="126" x2="666" y2="126" stroke="#854925" stroke-width="1.5" marker-end="url(#arr-brand)"/>
 
-  <!-- Column 4: Sandbox & Governance -->
-  <text x="694" y="130" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600">4. Sandbox &amp; Trust</text>
-  <text x="694" y="156" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700">Isolated Cloud VM</text>
-  <text x="694" y="176" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5">Browser, shell, filesystem</text>
-  <text x="694" y="194" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5">MCP connectors, A2A handoff</text>
+  <!-- Stage 4: Sandbox & Trust -->
+  <rect x="672" y="24" width="182" height="218" rx="6" fill="#F8F2E8" stroke="#DDCEBB" stroke-width="1"/>
+  <text x="686" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#854925">4. Sandbox &amp; Trust</text>
+  <text x="686" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="700" fill="#2B1C15">Isolated Cloud VM</text>
+  <text x="686" y="92" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">Browser, shell, filesystem</text>
+  <text x="686" y="109" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">MCP connectors, A2A handoff</text>
 
-  <rect x="694" y="216" width="190" height="92" rx="4" fill="#F4F4F5"/>
-  <text x="706" y="238" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="700">Dual-Agent &amp; HITL Gate</text>
-  <text x="706" y="257" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Verifier monitor (e.g. Sentinel)</text>
-  <text x="706" y="276" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">Low risk → Auto-execute</text>
-  <text x="706" y="294" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">High impact → Human sign-off</text>
+  <rect x="686" y="126" width="154" height="98" rx="5" fill="#EDE0CF"/>
+  <text x="696" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#2B1C15">Dual-Agent &amp; HITL</text>
+  <text x="696" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#685245">Verifier monitor (Sentinel)</text>
+  <text x="696" y="186" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#2B1C15">Low risk → Auto-run</text>
+  <text x="696" y="204" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" fill="#854925">High impact → Sign-off</text>
 
-  <!-- Feedback Loop -->
-  <path d="M 789 314 L 789 366 L 556 366 L 556 320" fill="none" stroke="#71717A" stroke-width="1.3" stroke-dasharray="4 4" marker-end="url(#arr-gray)"/>
-  <text x="672" y="384" text-anchor="middle" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11">Continuous feedback &amp; trust calibration loop</text>
+  <!-- Feedback loop -->
+  <path d="M 763 244 L 763 276 L 548 276 L 548 248" fill="none" stroke="#A58B76" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#arr-muted)"/>
+  <text x="655" y="292" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" fill="#A58B76">Continuous feedback &amp; trust calibration loop</text>
 
-  <!-- Footer Strip -->
-  <line x1="36" y1="412" x2="884" y2="412" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="460" y="434" text-anchor="middle" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600">Four core production challenges</text>
-  <text x="460" y="452" text-anchor="middle" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">Idle Compute Economics, Interruption Precision, Non-Stale Memory, and Sandboxed Trust</text>
+  <!-- Bottom summary bar -->
+  <rect x="26" y="306" width="828" height="28" rx="5" fill="#EDE0CF"/>
+  <text x="440" y="324" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#2B1C15">Core production challenges: Idle Compute Economics  /  Interruption Precision  /  Non-Stale Memory  /  Sandboxed Trust</text>
 </svg>
