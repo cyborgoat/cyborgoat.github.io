@@ -1,46 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 210" width="860" height="210" role="img" aria-labelledby="gw-title gw-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 315" width="900" height="315" role="img" aria-labelledby="gw-title gw-desc">
   <title id="gw-title">Evolution of the Digital Gateway (1990s to 2026+)</title>
-  <desc id="gw-desc">Monochrome five-era progression from Operating Systems in the 1990s to Personal Agents in 2026 onward.</desc>
+  <desc id="gw-desc">Swiss editorial black-and-white five-era progression from Operating Systems in the 1990s to Personal Agents in 2026 onward.</desc>
 
-  <rect width="860" height="210" rx="8" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <rect width="900" height="315" fill="#FFFFFF"/>
+
+  <!-- Editorial Header -->
+  <line x1="40" y1="32" x2="860" y2="32" stroke="#111111" stroke-width="2"/>
+  <text x="40" y="66" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">Evolution of the Digital Gateway</text>
+  <text x="860" y="65" text-anchor="end" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11.5">1990s – 2026+</text>
+  <line x1="40" y1="84" x2="860" y2="84" stroke="#E4E4E7" stroke-width="1"/>
+
+  <!-- Horizontal Progression Rail -->
+  <line x1="48" y1="118" x2="700" y2="118" stroke="#D4D4D8" stroke-width="1.5"/>
 
   <!-- Era 1: 1990s -->
-  <rect x="24" y="24" width="152" height="162" rx="6" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="38" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#71717A">1990s</text>
-  <text x="38" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700" fill="#111111">Operating</text>
-  <text x="38" y="97" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700" fill="#111111">System</text>
-  <text x="38" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">Gateway to</text>
-  <text x="38" y="147" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">computer resources</text>
+  <circle cx="48" cy="118" r="4.5" fill="#FFFFFF" stroke="#111111" stroke-width="1.6"/>
+  <text x="40" y="144" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" font-weight="600">1990s</text>
+  <text x="40" y="168" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="15.5" font-weight="700">Operating Systems</text>
+  <text x="40" y="192" fill="#27272A" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12">Windows, macOS</text>
+  <text x="40" y="212" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="11.5">Files &amp; local apps</text>
+
+  <line x1="196" y1="136" x2="196" y2="234" stroke="#E4E4E7" stroke-width="1"/>
 
   <!-- Era 2: 2000s -->
-  <rect x="189" y="24" width="152" height="162" rx="6" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="203" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#71717A">2000s</text>
-  <text x="203" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700" fill="#111111">Search</text>
-  <text x="203" y="97" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700" fill="#111111">Engine</text>
-  <text x="203" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">Gateway to</text>
-  <text x="203" y="147" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">information</text>
+  <circle cx="218" cy="118" r="4.5" fill="#FFFFFF" stroke="#111111" stroke-width="1.6"/>
+  <text x="210" y="144" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" font-weight="600">2000s</text>
+  <text x="210" y="168" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="15.5" font-weight="700">Web Browsers</text>
+  <text x="210" y="192" fill="#27272A" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12">Search &amp; URLs</text>
+  <text x="210" y="212" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="11.5">Pages &amp; hyperlinks</text>
+
+  <line x1="360" y1="136" x2="360" y2="234" stroke="#E4E4E7" stroke-width="1"/>
 
   <!-- Era 3: 2010s -->
-  <rect x="354" y="24" width="152" height="162" rx="6" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="368" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#71717A">2010s</text>
-  <text x="368" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700" fill="#111111">Mobile</text>
-  <text x="368" y="97" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700" fill="#111111">Ecosystem</text>
-  <text x="368" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">Gateway to</text>
-  <text x="368" y="147" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">digital services</text>
+  <circle cx="382" cy="118" r="4.5" fill="#FFFFFF" stroke="#111111" stroke-width="1.6"/>
+  <text x="374" y="144" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" font-weight="600">2010s</text>
+  <text x="374" y="168" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="15.5" font-weight="700">Mobile Apps</text>
+  <text x="374" y="192" fill="#27272A" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12">iOS, Android</text>
+  <text x="374" y="212" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="11.5">Siloed app icons</text>
 
-  <!-- Era 4: 2020-2025 -->
-  <rect x="519" y="24" width="152" height="162" rx="6" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="533" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#52525B">2020–2025</text>
-  <text x="533" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700" fill="#111111">AI</text>
-  <text x="533" y="97" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700" fill="#111111">Chatbot</text>
-  <text x="533" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">Gateway to</text>
-  <text x="533" y="147" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">on-demand intelligence</text>
+  <line x1="524" y1="136" x2="524" y2="234" stroke="#E4E4E7" stroke-width="1"/>
 
-  <!-- Era 5: 2026+ (Inverted Monochrome Emphasis) -->
-  <rect x="684" y="24" width="152" height="162" rx="6" fill="#111111" stroke="#111111" stroke-width="1"/>
-  <text x="698" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#A1A1AA">2026+</text>
-  <text x="698" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700" fill="#FFFFFF">Personal</text>
-  <text x="698" y="97" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="700" fill="#FFFFFF">Agent</text>
-  <text x="698" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#D4D4D8">Gateway to</text>
-  <text x="698" y="147" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#D4D4D8">outcomes &amp; action</text>
+  <!-- Era 4: 2023-2025 -->
+  <circle cx="546" cy="118" r="4.5" fill="#111111"/>
+  <text x="538" y="144" fill="#52525B" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" font-weight="600">2023 – 25</text>
+  <text x="538" y="168" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="15.5" font-weight="700">Chat Interfaces</text>
+  <text x="538" y="192" fill="#27272A" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12">ChatGPT, Claude</text>
+  <text x="538" y="212" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="11.5">Prompt-and-reply</text>
+
+  <!-- Era 5: 2026+ (Inverted Monochrome Focal Anchor) -->
+  <rect x="692" y="102" width="168" height="146" rx="3" fill="#111111"/>
+  <circle cx="712" cy="118" r="4" fill="#FFFFFF"/>
+  <text x="724" y="122" fill="#A1A1AA" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" font-weight="600">2026+</text>
+  <text x="708" y="160" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="16" font-weight="700">Personal Agents</text>
+  <text x="708" y="186" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12" font-weight="600">Persistent VMs</text>
+  <text x="708" y="208" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="11.5">Intent-driven execution</text>
+  <text x="708" y="226" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="11.5">Across all software</text>
+
+  <!-- Footer -->
+  <line x1="40" y1="272" x2="860" y2="272" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="40" y="296" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12">Each computing era abstracts the layer below it—from managing files and apps to delegating outcomes.</text>
 </svg>

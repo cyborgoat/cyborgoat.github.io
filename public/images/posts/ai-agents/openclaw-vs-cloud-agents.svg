@@ -1,44 +1,80 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 310" width="820" height="310" role="img" aria-labelledby="oc-title oc-desc">
-  <title id="oc-title">From Local DIY Agents to Managed Cloud VMs</title>
-  <desc id="oc-desc">Monochrome architectural contrast between early 2026 local self-hosted agents like OpenClaw and mid-to-late 2026 managed cloud-VM personal agents from frontier labs.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 410" width="880" height="410" role="img" aria-labelledby="oc-title oc-desc">
+  <title id="oc-title">From Local Tinkerer Stack to Managed Cloud Runtime</title>
+  <desc id="oc-desc">Architectural contrast between early-2026 local self-hosted agents like OpenClaw and mid-to-late 2026 frontier lab managed cloud VM agents.</desc>
+  <defs>
+    <marker id="oc-arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#111111"/>
+    </marker>
+  </defs>
 
-  <rect width="820" height="310" rx="8" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
+  <rect width="880" height="410" fill="#FFFFFF"/>
 
-  <!-- Left Panel: Local DIY (OpenClaw) -->
-  <rect x="28" y="26" width="356" height="258" rx="6" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="48" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#71717A">Early 2026 — Open-source catalyst</text>
-  <text x="48" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700" fill="#111111">Local DIY (OpenClaw)</text>
-  <line x1="48" y1="92" x2="364" y2="92" stroke="#E4E4E7" stroke-width="1"/>
+  <!-- Editorial Header -->
+  <line x1="40" y1="32" x2="840" y2="32" stroke="#111111" stroke-width="2"/>
+  <text x="40" y="66" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="22" font-weight="700" letter-spacing="-0.4">From Local Daemon to Managed Cloud Runtime</text>
+  <text x="840" y="65" text-anchor="end" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11.5">2026 ARCHITECTURE SHIFT</text>
+  <line x1="40" y1="84" x2="840" y2="84" stroke="#E4E4E7" stroke-width="1"/>
 
-  <text x="48" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#111111">Runtime</text>
-  <text x="48" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#52525B">Self-hosted daemon on your Mac, PC, or VPS</text>
+  <!-- LEFT COLUMN: OpenClaw (Local DIY) -->
+  <text x="40" y="114" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" font-weight="600">01  EARLY 2026</text>
+  <text x="40" y="138" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="18" font-weight="700">OpenClaw</text>
+  <text x="136" y="138" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="13">Self-hosted local daemon</text>
 
-  <text x="48" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#111111">Security boundary</text>
-  <text x="48" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#52525B">Direct OS and shell access; unvetted skill risks</text>
+  <!-- Minimalist Local Machine Schematic -->
+  <rect x="40" y="154" width="366" height="54" rx="3" fill="#FAFAFA" stroke="#D4D4D8" stroke-width="1" stroke-dasharray="4 3"/>
+  <!-- Laptop/Terminal icon -->
+  <rect x="56" y="168" width="24" height="17" rx="2" fill="none" stroke="#111111" stroke-width="1.4"/>
+  <line x1="52" y1="189" x2="84" y2="189" stroke="#111111" stroke-width="1.4"/>
+  <path d="M 62 174 L 66 177 L 62 180" fill="none" stroke="#111111" stroke-width="1.3"/>
+  <line x1="68" y1="180" x2="74" y2="180" stroke="#111111" stroke-width="1.3"/>
+  <text x="96" y="177" fill="#111111" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600">localhost / personal Mac or VPS</text>
+  <text x="96" y="194" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="11">Direct shell access, chat bridges, community skills</text>
 
-  <text x="48" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#111111">Economics</text>
-  <text x="48" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#52525B">Raw per-token API burn on 24/7 polling</text>
+  <!-- Left Specs -->
+  <line x1="40" y1="226" x2="406" y2="226" stroke="#F4F4F5" stroke-width="1"/>
+  <text x="40" y="246" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" font-weight="600">SECURITY</text>
+  <text x="128" y="246" fill="#27272A" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12.5">30,000+ exposed instances; malicious skills</text>
 
-  <text x="48" y="266" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#71717A">Proved demand, stalled on setup and trust</text>
+  <line x1="40" y1="262" x2="406" y2="262" stroke="#F4F4F5" stroke-width="1"/>
+  <text x="40" y="282" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" font-weight="600">ECONOMICS</text>
+  <text x="128" y="282" fill="#27272A" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12.5">Unpredictable raw API token burn on loops</text>
 
-  <!-- Directional Shift Arrow -->
-  <line x1="394" y1="155" x2="418" y2="155" stroke="#111111" stroke-width="1.8"/>
-  <polygon points="416,149 427,155 416,161" fill="#111111"/>
+  <line x1="40" y1="298" x2="406" y2="298" stroke="#F4F4F5" stroke-width="1"/>
+  <text x="40" y="318" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" font-weight="600">EXPERIENCE</text>
+  <text x="128" y="318" fill="#27272A" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12.5">High tinkering friction; developer audience</text>
 
-  <!-- Right Panel: Managed Cloud VM (Frontier Labs) -->
-  <rect x="436" y="26" width="356" height="258" rx="6" fill="#FFFFFF" stroke="#111111" stroke-width="1.5"/>
-  <text x="456" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#52525B">May–Dec 2026 — Frontier labs</text>
-  <text x="456" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="700" fill="#111111">Managed Cloud VM Agents</text>
-  <line x1="456" y1="92" x2="772" y2="92" stroke="#E4E4E7" stroke-width="1"/>
+  <!-- Center Divider & Transition Arrow -->
+  <line x1="440" y1="104" x2="440" y2="338" stroke="#E4E4E7" stroke-width="1"/>
+  <circle cx="440" cy="181" r="14" fill="#FFFFFF" stroke="#111111" stroke-width="1.2"/>
+  <line x1="433" y1="181" x2="445" y2="181" stroke="#111111" stroke-width="1.5" marker-end="url(#oc-arr)"/>
 
-  <text x="456" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#111111">Runtime</text>
-  <text x="456" y="136" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#52525B">Dedicated, zero-setup cloud VM per user</text>
+  <!-- RIGHT COLUMN: Frontier Cloud VMs -->
+  <text x="474" y="114" fill="#111111" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" font-weight="600">02  MAY – DEC 2026</text>
+  <text x="474" y="138" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="18" font-weight="700">Frontier Lab Agents</text>
+  <text x="652" y="138" fill="#71717A" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="13">Managed cloud VM</text>
 
-  <text x="456" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#111111">Security boundary</text>
-  <text x="456" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#52525B">Sandboxed VMs, HITL gates, and verifier agents</text>
+  <!-- Inverted High-Contrast Cloud VM Schematic -->
+  <rect x="474" y="154" width="366" height="54" rx="3" fill="#111111"/>
+  <!-- Shield / Isolated Sandbox icon -->
+  <path d="M 502 167 L 513 171 L 513 180 C 513 186 508 190 502 193 C 496 190 491 186 491 180 L 491 171 Z" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+  <path d="M 498 180 L 501 183 L 507 176" fill="none" stroke="#FFFFFF" stroke-width="1.4"/>
+  <text x="528" y="177" fill="#FFFFFF" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11.5" font-weight="600">Hardware-isolated cloud sandbox</text>
+  <text x="528" y="194" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="11">Verifier monitors, HITL gates, OAuth &amp; MCP</text>
 
-  <text x="456" y="214" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600" fill="#111111">Economics</text>
-  <text x="456" y="232" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#52525B">Bundled flat subscriptions plus tiered triage</text>
+  <!-- Right Specs -->
+  <line x1="474" y1="226" x2="840" y2="226" stroke="#F4F4F5" stroke-width="1"/>
+  <text x="474" y="246" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" font-weight="600">SECURITY</text>
+  <text x="556" y="246" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12" font-weight="500">Isolated VMs, verifier checks, virtual cards</text>
 
-  <text x="456" y="266" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#111111">Mainstream UX, with new vendor lock-in</text>
+  <line x1="474" y1="262" x2="840" y2="262" stroke="#F4F4F5" stroke-width="1"/>
+  <text x="474" y="282" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" font-weight="600">ECONOMICS</text>
+  <text x="556" y="282" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12" font-weight="500">Free tiers or flat $20–$30/mo plans</text>
+
+  <line x1="474" y1="298" x2="840" y2="298" stroke="#F4F4F5" stroke-width="1"/>
+  <text x="474" y="318" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" font-weight="600">EXPERIENCE</text>
+  <text x="556" y="318" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12" font-weight="500">Zero setup; mainstream mobile &amp; web</text>
+
+  <!-- Footer -->
+  <line x1="40" y1="358" x2="840" y2="358" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="40" y="382" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12">OpenClaw proved demand for persistent agents; frontier labs absorbed the security, billing, and setup burden.</text>
 </svg>
