@@ -1,54 +1,54 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 230" width="860" height="230" role="img" aria-labelledby="gen-title gen-desc">
   <title id="gen-title">Four Generations of AI Software</title>
-  <desc id="gen-desc">Four-step progression across Chatbot, Copilot, Autonomous Agent, and Proactive Personal Agent.</desc>
+  <desc id="gen-desc">Monochrome four-step progression across Chatbot, Copilot, Autonomous Agent, and Proactive Personal Agent.</desc>
 
-  <rect width="860" height="230" rx="8" fill="#FFFAF2" stroke="#DDCEBB" stroke-width="1"/>
+  <rect width="860" height="230" rx="8" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
 
   <!-- Gen I -->
-  <rect x="26" y="26" width="188" height="178" rx="6" fill="#F8F2E8" stroke="#DDCEBB" stroke-width="1"/>
-  <text x="42" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#685245">Gen I — Conversational</text>
-  <text x="42" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="700" fill="#2B1C15">Chatbot</text>
-  <line x1="42" y1="94" x2="198" y2="94" stroke="#DDCEBB" stroke-width="1"/>
-  <text x="42" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#854925">You ask → AI answers</text>
-  <text x="42" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">Intelligence on demand.</text>
-  <text x="42" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">Stateless, prompt-bound.</text>
+  <rect x="26" y="26" width="188" height="178" rx="6" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="42" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#71717A">Gen I — Conversational</text>
+  <text x="42" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="700" fill="#111111">Chatbot</text>
+  <line x1="42" y1="94" x2="198" y2="94" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="42" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">You ask → AI answers</text>
+  <text x="42" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">Intelligence on demand.</text>
+  <text x="42" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">Stateless, prompt-bound.</text>
 
   <!-- Arrow 1->2 -->
-  <line x1="218" y1="115" x2="228" y2="115" stroke="#A58B76" stroke-width="1.5"/>
-  <polygon points="226,111 232,115 226,119" fill="#A58B76"/>
+  <line x1="218" y1="115" x2="228" y2="115" stroke="#A1A1AA" stroke-width="1.5"/>
+  <polygon points="226,111 232,115 226,119" fill="#A1A1AA"/>
 
   <!-- Gen II -->
-  <rect x="234" y="26" width="188" height="178" rx="6" fill="#F8F2E8" stroke="#DDCEBB" stroke-width="1"/>
-  <text x="250" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#685245">Gen II — Assisted</text>
-  <text x="250" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="700" fill="#2B1C15">Copilot</text>
-  <line x1="250" y1="94" x2="406" y2="94" stroke="#DDCEBB" stroke-width="1"/>
-  <text x="250" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#854925">You work → AI assists</text>
-  <text x="250" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">Intelligence alongside you.</text>
-  <text x="250" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">Inline suggestions &amp; edits.</text>
+  <rect x="234" y="26" width="188" height="178" rx="6" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="250" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#71717A">Gen II — Assisted</text>
+  <text x="250" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16.5" font-weight="700" fill="#111111">Copilot</text>
+  <line x1="250" y1="94" x2="406" y2="94" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="250" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">You work → AI assists</text>
+  <text x="250" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">Intelligence alongside you.</text>
+  <text x="250" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">Inline suggestions &amp; edits.</text>
 
   <!-- Arrow 2->3 -->
-  <line x1="426" y1="115" x2="436" y2="115" stroke="#A58B76" stroke-width="1.5"/>
-  <polygon points="434,111 440,115 434,119" fill="#A58B76"/>
+  <line x1="426" y1="115" x2="436" y2="115" stroke="#A1A1AA" stroke-width="1.5"/>
+  <polygon points="434,111 440,115 434,119" fill="#A1A1AA"/>
 
   <!-- Gen III -->
-  <rect x="442" y="26" width="188" height="178" rx="6" fill="#F8F2E8" stroke="#DDCEBB" stroke-width="1"/>
-  <text x="458" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#685245">Gen III — Agentic</text>
-  <text x="458" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#2B1C15">Autonomous Agent</text>
-  <line x1="458" y1="94" x2="614" y2="94" stroke="#DDCEBB" stroke-width="1"/>
-  <text x="458" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#854925">You delegate → Executes</text>
-  <text x="458" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">Harnesses and tool loops.</text>
-  <text x="458" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">Bounded to discrete tasks.</text>
+  <rect x="442" y="26" width="188" height="178" rx="6" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="458" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#52525B">Gen III — Agentic</text>
+  <text x="458" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#111111">Autonomous Agent</text>
+  <line x1="458" y1="94" x2="614" y2="94" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="458" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">You delegate → Executes</text>
+  <text x="458" y="144" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">Harnesses and tool loops.</text>
+  <text x="458" y="162" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">Bounded to discrete tasks.</text>
 
   <!-- Arrow 3->4 -->
-  <line x1="634" y1="115" x2="644" y2="115" stroke="#854925" stroke-width="1.8"/>
-  <polygon points="642,110 649,115 642,120" fill="#854925"/>
+  <line x1="634" y1="115" x2="644" y2="115" stroke="#111111" stroke-width="1.8"/>
+  <polygon points="642,110 649,115 642,120" fill="#111111"/>
 
-  <!-- Gen IV (Warm Espresso Emphasis) -->
-  <rect x="650" y="26" width="184" height="178" rx="6" fill="#3A271D" stroke="#3A271D" stroke-width="1"/>
-  <text x="666" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#DDCEBB">Gen IV — Persistent</text>
-  <text x="666" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#FFFAF2">Proactive Agent</text>
-  <line x1="666" y1="94" x2="818" y2="94" stroke="#685245" stroke-width="1"/>
-  <text x="666" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#F8F2E8">Observes → Reasons →</text>
-  <text x="666" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#F8F2E8">Initiates → Acts → Learns</text>
-  <text x="666" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#DDCEBB">Always-on &amp; goal-driven.</text>
+  <!-- Gen IV (Inverted Monochrome Emphasis) -->
+  <rect x="650" y="26" width="184" height="178" rx="6" fill="#111111" stroke="#111111" stroke-width="1"/>
+  <text x="666" y="54" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="500" fill="#A1A1AA">Gen IV — Persistent</text>
+  <text x="666" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#FFFFFF">Proactive Agent</text>
+  <line x1="666" y1="94" x2="818" y2="94" stroke="#3F3F46" stroke-width="1"/>
+  <text x="666" y="118" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E4E4E7">Observes → Reasons →</text>
+  <text x="666" y="135" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" font-weight="600" fill="#E4E4E7">Initiates → Acts → Learns</text>
+  <text x="666" y="166" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#A1A1AA">Always-on &amp; goal-driven.</text>
 </svg>

@@ -1,67 +1,66 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 310" width="860" height="310" role="img" aria-labelledby="map-title map-desc">
   <title id="map-title">Five Always-On Personal Agents on a Shared Cloud VM Foundation</title>
-  <desc id="map-desc">Five equal columns comparing the primary strategic bet of Google Gemini Tasks, xAI Grok Bot, Meta Muse, OpenAI Dots, and Anthropic Claude Duet resting on a shared cloud-VM foundation.</desc>
+  <desc id="map-desc">Monochrome five-column comparison of Google Gemini Tasks, xAI Grok Bot, Meta Muse, OpenAI Dots, and Anthropic Claude Duet resting on a shared cloud-VM foundation.</desc>
 
-  <rect width="860" height="310" rx="8" fill="#FFFAF2" stroke="#DDCEBB" stroke-width="1"/>
+  <rect width="860" height="310" rx="8" fill="#FFFFFF" stroke="#E4E4E7" stroke-width="1"/>
 
-  <!-- Five equal pillars (each 152px wide, 12px gap, left margin 26px) -->
   <!-- 1. Google -->
-  <rect x="26" y="24" width="152" height="194" rx="6" fill="#F8F2E8" stroke="#DDCEBB" stroke-width="1"/>
-  <text x="40" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500" fill="#685245">Google</text>
-  <text x="40" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#2B1C15">Gemini Tasks</text>
-  <line x1="40" y1="84" x2="164" y2="84" stroke="#DDCEBB" stroke-width="1"/>
-  <text x="40" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#854925">Data gravity</text>
-  <text x="40" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">Workspace graph</text>
-  <text x="40" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">Chrome Auto Browse</text>
-  <text x="40" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">Free in 190 regions</text>
-  <text x="40" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#A58B76">Zero cold-start</text>
+  <rect x="26" y="24" width="152" height="194" rx="6" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="40" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500" fill="#71717A">Google</text>
+  <text x="40" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#111111">Gemini Tasks</text>
+  <line x1="40" y1="84" x2="164" y2="84" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="40" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">Data gravity</text>
+  <text x="40" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">Workspace graph</text>
+  <text x="40" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">Chrome Auto Browse</text>
+  <text x="40" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">Free in 190 regions</text>
+  <text x="40" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#71717A">Zero cold-start</text>
 
   <!-- 2. xAI -->
-  <rect x="190" y="24" width="152" height="194" rx="6" fill="#F8F2E8" stroke="#DDCEBB" stroke-width="1"/>
-  <text x="204" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500" fill="#685245">xAI</text>
-  <text x="204" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#2B1C15">Grok Bot</text>
-  <line x1="204" y1="84" x2="328" y2="84" stroke="#DDCEBB" stroke-width="1"/>
-  <text x="204" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#854925">API-free execution</text>
-  <text x="204" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">Managed Linux VM</text>
-  <text x="204" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">Teach-a-Task video</text>
-  <text x="204" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">Multi-bot rosters</text>
-  <text x="204" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#A58B76">Legacy web ops</text>
+  <rect x="190" y="24" width="152" height="194" rx="6" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="204" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500" fill="#71717A">xAI</text>
+  <text x="204" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#111111">Grok Bot</text>
+  <line x1="204" y1="84" x2="328" y2="84" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="204" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">API-free execution</text>
+  <text x="204" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">Managed Linux VM</text>
+  <text x="204" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">Teach-a-Task video</text>
+  <text x="204" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">Multi-bot rosters</text>
+  <text x="204" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#71717A">Legacy web ops</text>
 
   <!-- 3. Meta -->
-  <rect x="354" y="24" width="152" height="194" rx="6" fill="#F8F2E8" stroke="#DDCEBB" stroke-width="1"/>
-  <text x="368" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500" fill="#685245">Meta</text>
-  <text x="368" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#2B1C15">Meta Muse</text>
-  <line x1="368" y1="84" x2="492" y2="84" stroke="#DDCEBB" stroke-width="1"/>
-  <text x="368" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#854925">Consumer reach</text>
-  <text x="368" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">WhatsApp native</text>
-  <text x="368" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">Sentinel verifier</text>
-  <text x="368" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">$299 Muse Charm</text>
-  <text x="368" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#A58B76">10M+ US downloads</text>
+  <rect x="354" y="24" width="152" height="194" rx="6" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="368" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500" fill="#71717A">Meta</text>
+  <text x="368" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#111111">Meta Muse</text>
+  <line x1="368" y1="84" x2="492" y2="84" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="368" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">Consumer reach</text>
+  <text x="368" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">WhatsApp native</text>
+  <text x="368" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">Sentinel verifier</text>
+  <text x="368" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">$299 Muse Charm</text>
+  <text x="368" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#71717A">10M+ US downloads</text>
 
   <!-- 4. OpenAI -->
-  <rect x="518" y="24" width="152" height="194" rx="6" fill="#F8F2E8" stroke="#DDCEBB" stroke-width="1"/>
-  <text x="532" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500" fill="#685245">OpenAI</text>
-  <text x="532" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#2B1C15">OpenAI Dots</text>
-  <line x1="532" y1="84" x2="656" y2="84" stroke="#DDCEBB" stroke-width="1"/>
-  <text x="532" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#854925">Habitual breadth</text>
-  <text x="532" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">ChatGPT Plus &amp; Ent.</text>
-  <text x="532" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">1,000s of connectors</text>
-  <text x="532" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">1Password &amp; Activity</text>
-  <text x="532" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#A58B76">Default AI habit</text>
+  <rect x="518" y="24" width="152" height="194" rx="6" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="532" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500" fill="#71717A">OpenAI</text>
+  <text x="532" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#111111">OpenAI Dots</text>
+  <line x1="532" y1="84" x2="656" y2="84" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="532" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">Habitual breadth</text>
+  <text x="532" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">ChatGPT Plus &amp; Ent.</text>
+  <text x="532" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">1,000s of connectors</text>
+  <text x="532" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">1Password &amp; Activity</text>
+  <text x="532" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#71717A">Default AI habit</text>
 
   <!-- 5. Anthropic -->
-  <rect x="682" y="24" width="152" height="194" rx="6" fill="#F8F2E8" stroke="#DDCEBB" stroke-width="1"/>
-  <text x="696" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500" fill="#685245">Anthropic</text>
-  <text x="696" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#2B1C15">Claude Duet</text>
-  <line x1="696" y1="84" x2="820" y2="84" stroke="#DDCEBB" stroke-width="1"/>
-  <text x="696" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#854925">High-trust judgment</text>
-  <text x="696" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">Opus 5.5 briefs</text>
-  <text x="696" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">Slack-like channels</text>
-  <text x="696" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">Strict HITL outbox</text>
-  <text x="696" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#A58B76">Chief of staff UX</text>
+  <rect x="682" y="24" width="152" height="194" rx="6" fill="#FAFAFA" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="696" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="500" fill="#71717A">Anthropic</text>
+  <text x="696" y="70" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#111111">Claude Duet</text>
+  <line x1="696" y1="84" x2="820" y2="84" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="696" y="106" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">High-trust judgment</text>
+  <text x="696" y="128" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">Opus 5.5 briefs</text>
+  <text x="696" y="146" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">Slack-like channels</text>
+  <text x="696" y="164" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">Strict HITL outbox</text>
+  <text x="696" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" fill="#71717A">Chief of staff UX</text>
 
   <!-- Shared Foundation Bar -->
-  <rect x="26" y="236" width="808" height="50" rx="6" fill="#EDE0CF" stroke="#DDCEBB" stroke-width="1"/>
-  <text x="430" y="258" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#2B1C15">Shared foundation across all five platforms</text>
-  <text x="430" y="275" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#685245">Dedicated cloud VM  /  Asynchronous event loop  /  Human approval gates  /  Bundled subscription compute</text>
+  <rect x="26" y="236" width="808" height="50" rx="6" fill="#F4F4F5" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="430" y="258" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" fill="#111111">Shared foundation across all five platforms</text>
+  <text x="430" y="275" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#52525B">Dedicated cloud VM  /  Asynchronous event loop  /  Human approval gates  /  Bundled subscription compute</text>
 </svg>
