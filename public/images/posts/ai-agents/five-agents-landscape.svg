@@ -1,6 +1,21 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 450" width="900" height="450" role="img" aria-labelledby="five-title five-desc">
   <title id="five-title">Five Frontier Agents, Five Different Bets</title>
   <desc id="five-desc">Five equal monochrome editorial columns comparing Google Gemini Tasks, xAI Grok Bot, Meta Muse, OpenAI Dots, and Anthropic Claude Duet over a shared cloud-VM foundation.</desc>
+  <defs>
+    <filter id="mono" color-interpolation-filters="sRGB">
+      <feColorMatrix type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncR type="linear" slope="1.25" intercept="-0.15"/>
+        <feFuncG type="linear" slope="1.25" intercept="-0.15"/>
+        <feFuncB type="linear" slope="1.25" intercept="-0.15"/>
+      </feComponentTransfer>
+    </filter>
+    <clipPath id="clip-1"><rect x="40" y="106" width="24" height="24" rx="4"/></clipPath>
+    <clipPath id="clip-2"><rect x="208" y="106" width="24" height="24" rx="4"/></clipPath>
+    <clipPath id="clip-3"><rect x="376" y="106" width="24" height="24" rx="4"/></clipPath>
+    <clipPath id="clip-4"><rect x="544" y="106" width="24" height="24" rx="4"/></clipPath>
+    <clipPath id="clip-5"><rect x="712" y="106" width="24" height="24" rx="4"/></clipPath>
+  </defs>
 
   <rect width="900" height="450" fill="#FFFFFF"/>
 
@@ -10,15 +25,8 @@
   <text x="860" y="65" text-anchor="end" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11.5">LATE 2026 LANDSCAPE</text>
   <line x1="40" y1="84" x2="860" y2="84" stroke="#E4E4E7" stroke-width="1"/>
 
-  <!-- 5 Equal Columns (width 156 each, 10px gutter, x = 40, 206, 372, 538, 704) -->
-
   <!-- Col 1: Google / Gemini Tasks -->
-  <!-- Minimalist Grid/Ecosystem Glyph -->
-  <rect x="40" y="106" width="10" height="10" fill="#111111"/>
-  <rect x="54" y="106" width="10" height="10" fill="none" stroke="#111111" stroke-width="1.3"/>
-  <rect x="40" y="120" width="10" height="10" fill="none" stroke="#111111" stroke-width="1.3"/>
-  <rect x="54" y="120" width="10" height="10" fill="#111111"/>
-
+  <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAABp1BMVEVHcEwks4M2ltktu2/sxyHkVmPkbFyGymJeieuhzlE7if00kO3qXVo7ifxKkez0uhzzqh4St3FLwWsxhv9Fhvj3vBj2R0gxhv8zh//KyTsrvWf6RUMUuWj0VkjxqCTwXU7zXEbsT1f4vRfb0THC1UOtcqnuZE3CaZH1nCCb1FnxSlAxhv+a01klrpoxhv85oc/wgjL4RkWDgdT2SEn6Q0FtyWW91UUxhv8yhv8yh/82h/43ivo+iPw5jfY6kPBHifg8nNNSifI8lOnsUVc8oMf2vhhLr5wUuWeTfMBqhuRJqqo7mNzyS053x2pDpblpw3KEgc1VtY/4RkXWYHZhvns0pLszqKutdKU7luPdW2y10EbCao7MZYOieLHYyi9fuYQetnbqkTLooitgk93nfka4bpmS0Fzysxx3hNlTnsxEunsqr5LTuDJLwG6Ku2aovU9kpLA/tIsxrJ29wT/Tf2q2hY+aiLBMl+GMlq1xmsLRcXjRjVuUrXPlvSW/eY6CjMfPnEvK0TrIrENxjdewqV6skouzm3GQn5R2uHZ2rotqqpoAshpHcEw3yyA9AAAAjXRSTlMA/hL+/v7+/v7+vlT91P0v/S1JLUaB3N7yEtwqgRJMvVNB3dpVSdTa2sV9fdPaha+w8rCFhbCv/////////////////////////////////////////////////////////////////////////////////////////////////////////////////wC9sE0CAAADIElEQVRYhc2V+1vSUBjHj1GghTM1byipaaV2v8LGRUVj3hCdSmVFJmaCoCKi4B0UsP7q3nO24eaVnT1PT9/fP5993/dsZwj972lu1skLgj7DW0F4o0tQLwj1enirIIyNWXUIekAw0KND8AoKDNyi59sJ/7mdWlBP+KnH1AWAx4KvD6kLiPwXygptMv/zI12FU/7bEA3fquAnXmvn2xT80MTSPa28Vc0PD9/QKDCbzVNKvrxcG//oLN/fX6mFbzUbjdvbKr6/97aG5xsxv7+P9y/xvZCSDRfzTqeztCmsxoWFjY2N/WRyc3PiYAnWJ/NOrrGEs2hbIHwS8wcHRxJPcJw71/Evgd/Z2UnmcoQ/KvKcGPvVi7j/AwJ8PpdLpVLAh9S8HefyElVdmD88PMznc4VUKp0OhcoZBW8XY2uovfjpXfM4wB/n84UC4UMM0+sivJ3jWLtssFWe+zSsdXdJ5uez2ezx8W6hsJZOh0NbDONykefbWZaVcZzGJ4oDqap78EtMNBol/O7vP2tr4fDWFuN2ORwceboosJ2m4bk0StUHKXt7YEhkV4GXBR4scMgC29nUqgR7kGgisbq6snICgvFwuA8LXJLAxrKXCPAIN0mCwWBRMDIyHu4b9ZAKHF4ACNSG4gg4TXUEDyYyouD7pHdkfLBv9BOpwJ03qJYoHWNHMJjJJGYrKkySABs87mIFWAHLipLzxyiO0pHJzIJgxXcyrazgkCrIiobLL8hOIjCZfNMXVJDfg6u/p/dgWDT5/NPqLYgG7Lj2VukEwaLP58cCpUFSXPs5w4FUKCsMikeJDbCJUi4UyNNFYpj0FoeQDCVfzN2nFWYUBg3XcreigmRwuzTwMIVcIQAVsMHj1vRjQcjkwxXi3oBsYLTxqAlXiMS964EZ0aD154pqiCC+LhlKOP+zeeePRSLx5fUANrzQziPkj8Wggmig4VENCCJly9hAMQCOJRYxlGHDMzoeKhgMc9hQTSlAFhCAgbYAVMCCubIaagEy8DwI6HnUwoOhRYfgBgh4zS+xMhaet+jh8Qx6JkComuepXwLJoJP/B/kLRT9a7+Axo0UAAAAASUVORK5CYII=" x="40" y="106" width="24" height="24" clip-path="url(#clip-1)" filter="url(#mono)" preserveAspectRatio="xMidYMid meet"/>
   <text x="40" y="152" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" font-weight="600">GOOGLE</text>
   <text x="40" y="174" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="16" font-weight="700">Gemini Tasks</text>
   <text x="40" y="196" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12" font-weight="600">Ecosystem &amp; scale</text>
@@ -32,11 +40,7 @@
   <line x1="196" y1="104" x2="196" y2="316" stroke="#E4E4E7" stroke-width="1"/>
 
   <!-- Col 2: xAI / Grok Bot -->
-  <!-- Minimalist Terminal/Multi-Bot Glyph -->
-  <rect x="208" y="106" width="24" height="24" rx="2" fill="none" stroke="#111111" stroke-width="1.4"/>
-  <path d="M 214 114 L 219 118 L 214 122" fill="none" stroke="#111111" stroke-width="1.4"/>
-  <line x1="221" y1="122" x2="227" y2="122" stroke="#111111" stroke-width="1.4"/>
-
+  <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAYFBMVEX///8AAADW1tbg4OD19fWmpqb8/PzAwMAUFBRBQUHPz89sbGzKysqzs7PS0tKPj4/n5+dSUlLt7e1bW1uAgIB4eHgmJiYuLi4fHx9HR0c5OTmbm5uIiIgODg5hYWFxcXHM08hyAAABkklEQVRYhe2V15qDIBCFGQuWRMWSHpP3f8uFZE3mIBjN3u3nuYT5YSoIsWrVKiGa+C+0TFqi7/GwS4m+PiCKM3rqKzzf0EuPhSYIuaZpGR/fePpMorwT16nx42HHDLPitZ7ACZT4fG+ZUb3lW+oEJ+xceHFmFrfA3r7CCftRJuKU3z7CtbYYxoXvyRiS5MK1ohpzGbnxbOvGjS7OXBbc+b7w41plCieUeik58JVKTvLaW1aou45BQVit+oAbDfEedKYklsbXHpbC/VCEpOf4dR4uHp1da1+jG8cPntK5lQu7u6+fkufwgiktF+Iih+tvS6+35sK0TjCngIMUnzo6G/Qyu4ZaBVxvBvs5JN1MfgO8cX8Y02xOGGoPvCl+hcctcT/TwxBBQjYf+I7G1jji6dSbbT0o1e9yCPNM/t9QHcHwHa/EvLaRm7eeRHi3MDV97uLRhqxQFYZRjXnrNRxXHPOb2Z8XNn/v+tsmP68d7B3df2Pj/bz4Q+rnBfQk8ZZo8oDLUyWjkNuVi1+ZVatW/W/9AIkCDiCwf2LaAAAAAElFTkSuQmCC" x="208" y="106" width="24" height="24" clip-path="url(#clip-2)" filter="url(#mono)" preserveAspectRatio="xMidYMid meet"/>
   <text x="208" y="152" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" font-weight="600">xAI</text>
   <text x="208" y="174" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="16" font-weight="700">Grok Bot</text>
   <text x="208" y="196" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12" font-weight="600">Raw automation</text>
@@ -50,10 +54,7 @@
   <line x1="364" y1="104" x2="364" y2="316" stroke="#E4E4E7" stroke-width="1"/>
 
   <!-- Col 3: Meta / Muse -->
-  <!-- Minimalist Shield/Sentinel Glyph -->
-  <path d="M 388 105 L 399 109 L 399 118 C 399 124 394 128 388 131 C 382 128 377 124 377 118 L 377 109 Z" fill="none" stroke="#111111" stroke-width="1.4"/>
-  <circle cx="388" cy="118" r="3" fill="#111111"/>
-
+  <image href="data:image/png;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBwgHBgkIBwgKCgkLDRYPDQwMDRsUFRAWIB0iIiAdHx8kKDQsJCYxJx8fLT0tMTU3Ojo6Iys/RD84QzQ5OjcBCgoKDQwNGg8PGjclHyU3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3Nzc3N//AABEIAEAAQAMBEQACEQEDEQH/xAAZAAEBAQEBAQAAAAAAAAAAAAAABgQFBwL/xAAyEAABAwMCAwYDCQEAAAAAAAABAAIDBAURBhIhMVEHE0FhcYEikbEWIzIzQnKCocEU/8QAGgEBAAMAAwAAAAAAAAAAAAAAAAMEBQECBv/EACoRAAICAQMCBQMFAAAAAAAAAAABAgMEBRExEiETMkFRYRSh8BUiccHR/9oADAMBAAIRAxEAPwD3FAEAQBAEAQBAEAQBAEAQBAEAQBAEAQHA1Tqy36bjaKndLUyDLII+ZHUnwCuYmFZkv9vZe5WyMqFHm5OFaO023VlU2CvpX0QccNlMm9g/ccDHqrd+j2wj1QfUVqtShJ7SWxQag1PR2Xu4i19TVy/l08PFxHU9AqmLhWZG7XaK5bJ8nMro2XLfojDada09VXNoblRzW6pecMbNyJ8BkgEZ9FPfpkoQ8SuSnH4IKNShOfRZHpfyVSzDSCAID5ke2ONz3nDWjJPQJs32Rw3stzzDRVF9qdT19+ubO8iieDFG8ZG4/hH8Wj5kFegz5vDx448OXz+fJj4cfqbpWz4RS9otttlTp+aorQ2OeEfcStb8W7wb5g+I9/BUdMtuV6jDh8lrUIVeC5T5XBMdldTSm61EFaHOuHdgU75Dn4AOLRnkcY9loaxGfhLp8vr/ACUtM6PEbl5iv15aI7lYp5dg/wCilaZY3Y44HFw9x/eFm6bkOnIS9H2Zc1HHVtLfqu5p0Zcn3XT1LUTO3TNBjkPVzeGfcYPuo8+hUZEorj0JcG53URk+TtqmWwgMV7a99mr2xZ3uppA3HXaVLQ0rYt8boivTdUkvZkj2VTQR2SsjMjQ9s5e/Jxhu1uD6cCtXW4y8eL27bf2ZmkTj4Uk333MtXMdbaojpICTaKI7pHDk/qffkPLJUkI/p+K5y88vsRTl9dkqEfJE+e0azzW6tp9S2kd3JE5om2jkRwa70/SfZdNMvjZGWNbw+Pz7k+dU62r4enJUUV/ortpma4b2saIXd+wnjG7HFp/zrwVCzFspyFXt69vktxya7KHPf07nM7LGvbp6YuztdUuLfTa0fVW9aaeStvb/SrpCaoe/uWSyDVCAHigIi5dnNHU1j5qSrfTRvOTF3YcB5N4jA+a2adZshBRnHf5Me7SK5z6oy2KWxWaksdEKajacE5e93Fzz1KzsnJsyJ9czRx8eGPDpgbp4IqiF8M7GvikaWvY4ZDgeYUEZOLTXJNKKktnwQ0/ZlSOqi+nuE0UBOe6LA4jyDs/UFbMNbtUdnFN+5kz0iDlupdiztlBBbKGKjpGbYYhgA8z1J8ysm22Vs3OfLNOqqNUFCPCNSjJAgCAIAgCAIAgCAIAgCAIAgCAIAgP/Z" x="376" y="106" width="24" height="24" clip-path="url(#clip-3)" filter="url(#mono)" preserveAspectRatio="xMidYMid meet"/>
   <text x="376" y="152" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" font-weight="600">META</text>
   <text x="376" y="174" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="16" font-weight="700">Meta Muse</text>
   <text x="376" y="196" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12" font-weight="600">Consumer &amp; hardware</text>
@@ -67,13 +68,7 @@
   <line x1="532" y1="104" x2="532" y2="316" stroke="#E4E4E7" stroke-width="1"/>
 
   <!-- Col 4: OpenAI / Dots -->
-  <!-- Minimalist Connected Nodes Glyph -->
-  <circle cx="550" cy="118" r="3.5" fill="#111111"/>
-  <circle cx="564" cy="111" r="3.5" fill="none" stroke="#111111" stroke-width="1.4"/>
-  <circle cx="564" cy="125" r="3.5" fill="none" stroke="#111111" stroke-width="1.4"/>
-  <line x1="553" y1="116" x2="561" y2="112" stroke="#111111" stroke-width="1.2"/>
-  <line x1="553" y1="120" x2="561" y2="124" stroke="#111111" stroke-width="1.2"/>
-
+  <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAY1BMVEX///8AAACYmJj5+fnz8/P29vaOjo4YGBjQ0NDDw8Pl5eXX19dQUFDLy8t1dXWfn5+tra0uLi47Ozu2trZfX19oaGhLS0s0NDQmJiaHh4dubm4gICBGRkbt7e0KCgoSEhJ+fn57FpRlAAACjUlEQVRYhe1WW4OyIBB1Ak0EL3kpM63+/6/8mAGR6kPdfdqHzsPGKnPmdhiMoi+++OPgaZ7L35tXJyB0v+MQN3Ao2M/tS213SoTMK4Wrqhjrc1tNu+0rgEdj19nZi4Xvs8+009gFc0fTizI55bsIdNizvXhoK5XSOh/1ugmbOUiAyoZCFVi86tQg2yY4ANAve2LQlf+qAai3zKfkCK3dDPC0ucxi0Jxi3f6KZom1bzPn+GbsOBj2EHgNM8HB+ZIjPVTE1gGs6Ir1AGfZzwT0LC4oFfxzZSSxFT0NWitRdPQJKiugSb+DexPlAGnQPqcEmUeQYkqXbMlE6QjCp0uLlvsEbDAKdrUkUUJQz5NONfIJEGVJ2dst9DBYA2HS8wlQBrGvJ95qaYbaUJnoFoLOhp7p3kFta5cADHsJlleUzWBib4N9aEx6/yegqXDA9RQUY260xx5wzD8ISoaCOuM/Q0iMzGaHZ1hN5SuBdp6dTI4iOFdae9qpc/UHAQbFTQ6BsaIniaIFp86FCPjbkPBQuBZJLJqyopXqnSA42PTO0TafpiGOYV7MDbAE+cpsjedT60phpPxCUCwz9wOT2T3r1pQCBuYTZGtDCQeyWnQr8X4c5WsRx7UDnaJM6V7spojTaaZ6OQKGvS6C9hheE9mTOHj1mAmO4mLlGEBs6Xn3OklcBLBuT2I0FdbDrLfNkrXNJHEHKgyxTB/rnWTQ04Tv4HbYvOLHN5mVnletii1zKqO3TfTLIMGBs+NmxSSgbqgQKUriMjd961ZzkFTru7rgT+/y4f3qneSDXZePmnr2L+6b97KHuHm2Z3UVNd1FjRTJ6f1L4eex3PZ9Hr0jsxSnX7h3HPqDN3j+v/jir+AfWRkZ4tp3YAUAAAAASUVORK5CYII=" x="544" y="106" width="24" height="24" clip-path="url(#clip-4)" filter="url(#mono)" preserveAspectRatio="xMidYMid meet"/>
   <text x="544" y="152" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" font-weight="600">OPENAI</text>
   <text x="544" y="174" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="16" font-weight="700">OpenAI Dots</text>
   <text x="544" y="196" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12" font-weight="600">ChatGPT continuity</text>
@@ -87,12 +82,7 @@
   <line x1="700" y1="104" x2="700" y2="316" stroke="#E4E4E7" stroke-width="1"/>
 
   <!-- Col 5: Anthropic / Claude Duet -->
-  <!-- Minimalist Checkpoint/Gate Glyph -->
-  <line x1="712" y1="108" x2="712" y2="128" stroke="#111111" stroke-width="1.5"/>
-  <line x1="734" y1="108" x2="734" y2="128" stroke="#111111" stroke-width="1.5"/>
-  <circle cx="723" cy="118" r="4.5" fill="none" stroke="#111111" stroke-width="1.4"/>
-  <circle cx="723" cy="118" r="1.5" fill="#111111"/>
-
+  <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAMAAACdt4HsAAAAG1BMVEXZdlbabEjacU/aZ0H+9/X67ejil4Hruavy0som81XtAAAD70lEQVRYhe1W2ZIbIQzUwQD//8XR0RKMvZWqVN5SYe0xYNRqtWSxRP/HPzvkL83nmjeE/CEer/GMzb2ce/4WQT4+aT4+Dh2D+71HcdsDIwlQFHTbYsnn6QhL2rMI5V+MJylInFSbjinH+Is6AavXvANgcUI7ADzwnDgpbfa14SeTAiep4VMgj7EVjA+CrRxfDj9eT/G2lwOof6/bpmPlwTBqj60NcwTOSUFDUs+puRVdA+Ke4NNt8+G1V5KZAxRiOkyOsk89RcCAkJGEivyRe7DcmV2osMYwI2BCGbgUgbjYEIRu7tiPh2GUpZ9zQHtNRA3hqP98ZAUlYRM8KMRETZXR6NSBl/yFplkAY8PjMCx9PHWeAN9YWsI1/9bD1woOz1SjHhQ0zFwIm1g9FPMmfjPoGnLX7AzM1jWcATaeo9mVChG5ZpTZMgOaDvA4AI2YugCgXihtJg1HFkbGO4NCwORYepy9AXoVE46Ia+yePWnPzKrKN/FbiphoOv8YM0yZ5trPnnSJ9z30RQJU7Pcwd8jjvwh9aeCfHEPA7ZvE3r6T5ezF9smA51rT+oX9pNRj9Nr5Gk+oa71mHrYOYH55AhoMt8H9gDCevSalhlwAOdH11Bg/SejGaYsw82GVkWv2fmdRrLVtgMtLghmhxeCTRDAotIgdjy8RPDKLzYJbU5ODm1I/Cick4Z9q4UFPMKQ+CAYsHUkWI30q6PVz0midkTuEsM9nArFymq8bxfRTWvsBhkZRc7EP2+Ru75U/fnmXo/UIFyfKcYG1IAuIws2jBp/uIvMDIQiqKNyFfmFWLFQ2upq67bJWsFzN7T1tKZcjBGuv+zcQ2mfv1OhIj6NMvxkGAYErTQzNqCHdf5bjNiLRRr0/GVh0VI1/OzQPyvmgCoDbv7mPe8hMvZimUtyJ6nfFRhkerxcDoxO3uqudN6L1ZKPB0ScNaD6JwDcNugOyHJHGZ6TaZmbo1DL1Vl5RQm3QWbi2YsQN41DO2qWPi3FZFawXB4Twac5+LOtmJZEw9GBCJn4N+rSW1NIzFkzCoSIIm9F82Qvx54jbCWa7GYcqYavv4y8AKQEq36AiiGbqRRVYHYLWnh2F/YkFbL7pAkD5PO0o1QxesYqG+B624YdVTmR6IwWAkwK3eEqeVsRMZ8V6shF7UU9ysauTKkdK6k14iJ4KfJ2LaukPwcGD5AwUW3p0BOP8BjYdQ3tKm2BQ6OlKy+IDNtp9ByK4IghIuAtaqiIGK22sWtUWgUudOPeKd776IrHO9/XBYHB0w0KOa+1ItF3VuhggAG5w1ZJaLyB9vzEhPfMGLrlBUy/fxwlkI7jk17365qL3Ny8SNn4BI7siq1gJmlgAAAAASUVORK5CYII=" x="712" y="106" width="24" height="24" clip-path="url(#clip-5)" filter="url(#mono)" preserveAspectRatio="xMidYMid meet"/>
   <text x="712" y="152" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5" font-weight="600">ANTHROPIC</text>
   <text x="712" y="174" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="16" font-weight="700">Claude Duet</text>
   <text x="712" y="196" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12" font-weight="600">Executive restraint</text>
