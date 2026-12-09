@@ -1,8 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 365" width="900" height="365" role="img" aria-labelledby="gen-title gen-desc">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 325" width="900" height="325" role="img" aria-labelledby="gen-title gen-desc">
   <title id="gen-title">Four Generations of AI Software</title>
-  <desc id="gen-desc">Swiss editorial monochrome progression across four generations of AI software: Chatbot, Copilot, Autonomous Agent, and Proactive Personal Agent, with interaction loop schematics.</desc>
+  <desc id="gen-desc">Swiss editorial monochrome progression across four generations of AI software: Chatbot, Copilot, Autonomous Agent, and Proactive Personal Agent.</desc>
 
-  <rect width="900" height="365" fill="#FFFFFF"/>
+  <rect width="900" height="325" fill="#FFFFFF"/>
 
   <!-- Editorial Header -->
   <line x1="40" y1="32" x2="860" y2="32" stroke="#111111" stroke-width="2"/>
@@ -11,72 +11,43 @@
   <line x1="40" y1="84" x2="860" y2="84" stroke="#E4E4E7" stroke-width="1"/>
 
   <!-- Gen I: Chatbot -->
-  <text x="40" y="114" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" font-weight="600">01  CONVERSATIONAL</text>
-  <!-- Micro-diagram: Single prompt-reply ping-pong -->
-  <circle cx="48" cy="138" r="4" fill="#111111"/>
-  <line x1="56" y1="138" x2="108" y2="138" stroke="#111111" stroke-width="1.3"/>
-  <polygon points="105,134 112,138 105,142" fill="#111111"/>
-  <circle cx="120" cy="138" r="4" fill="none" stroke="#111111" stroke-width="1.4"/>
+  <text x="40" y="118" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" font-weight="600">01  CONVERSATIONAL</text>
+  <text x="40" y="148" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="17.5" font-weight="700">Chatbot</text>
+  <text x="40" y="176" fill="#18181B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12.5" font-weight="600">You ask → AI answers</text>
+  <text x="40" y="204" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12">Intelligence on demand.</text>
+  <text x="40" y="222" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12">Stateless, prompt-bound.</text>
+  <text x="40" y="250" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5">Pure LLM</text>
 
-  <text x="40" y="176" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="17.5" font-weight="700">Chatbot</text>
-  <text x="40" y="204" fill="#18181B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12.5" font-weight="600">You ask → AI answers</text>
-  <text x="40" y="232" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12">Intelligence on demand.</text>
-  <text x="40" y="250" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12">Stateless, prompt-bound.</text>
-  <text x="40" y="282" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5">Pure LLM</text>
-
-  <line x1="234" y1="104" x2="234" y2="294" stroke="#E4E4E7" stroke-width="1"/>
+  <line x1="234" y1="104" x2="234" y2="262" stroke="#E4E4E7" stroke-width="1"/>
 
   <!-- Gen II: Copilot -->
-  <text x="252" y="114" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" font-weight="600">02  ASSISTED</text>
-  <!-- Micro-diagram: Parallel user track + inline AI suggestion -->
-  <line x1="254" y1="133" x2="332" y2="133" stroke="#111111" stroke-width="1.4"/>
-  <line x1="254" y1="144" x2="332" y2="144" stroke="#A1A1AA" stroke-width="1.2" stroke-dasharray="3 2"/>
-  <circle cx="280" cy="133" r="2.5" fill="#111111"/>
-  <circle cx="308" cy="133" r="2.5" fill="#111111"/>
-  <line x1="280" y1="143" x2="280" y2="136" stroke="#111111" stroke-width="1.1"/>
-  <line x1="308" y1="143" x2="308" y2="136" stroke="#111111" stroke-width="1.1"/>
+  <text x="252" y="118" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" font-weight="600">02  ASSISTED</text>
+  <text x="252" y="148" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="17.5" font-weight="700">Copilot</text>
+  <text x="252" y="176" fill="#18181B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12.5" font-weight="600">You work → AI assists</text>
+  <text x="252" y="204" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12">Intelligence alongside you.</text>
+  <text x="252" y="222" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12">Inline suggestions &amp; edits.</text>
+  <text x="252" y="250" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5">Editor + Context</text>
 
-  <text x="252" y="176" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="17.5" font-weight="700">Copilot</text>
-  <text x="252" y="204" fill="#18181B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12.5" font-weight="600">You work → AI assists</text>
-  <text x="252" y="232" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12">Intelligence alongside you.</text>
-  <text x="252" y="250" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12">Inline suggestions &amp; edits.</text>
-  <text x="252" y="282" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5">Editor + Context</text>
-
-  <line x1="446" y1="104" x2="446" y2="294" stroke="#E4E4E7" stroke-width="1"/>
+  <line x1="446" y1="104" x2="446" y2="262" stroke="#E4E4E7" stroke-width="1"/>
 
   <!-- Gen III: Autonomous Agent -->
-  <text x="464" y="114" fill="#52525B" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" font-weight="600">03  AGENTIC</text>
-  <!-- Micro-diagram: Delegated bounded tool loop -->
-  <circle cx="470" cy="138" r="3.5" fill="#111111"/>
-  <line x1="476" y1="138" x2="494" y2="138" stroke="#111111" stroke-width="1.3"/>
-  <rect x="496" y="128" width="44" height="20" rx="10" fill="none" stroke="#111111" stroke-width="1.4"/>
-  <circle cx="518" cy="138" r="2.5" fill="#111111"/>
-  <line x1="542" y1="138" x2="558" y2="138" stroke="#111111" stroke-width="1.3"/>
-  <polygon points="556,134 562,138 556,142" fill="#111111"/>
-
-  <text x="464" y="176" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="17.5" font-weight="700">Autonomous Agent</text>
-  <text x="464" y="204" fill="#18181B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12.5" font-weight="600">You delegate → Executes</text>
-  <text x="464" y="232" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12">Model + tool-calling harness.</text>
-  <text x="464" y="250" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12">Bounded to discrete tasks.</text>
-  <text x="464" y="282" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5">Model + Harness</text>
+  <text x="464" y="118" fill="#52525B" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" font-weight="600">03  AGENTIC</text>
+  <text x="464" y="148" fill="#111111" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="17.5" font-weight="700">Autonomous Agent</text>
+  <text x="464" y="176" fill="#18181B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12.5" font-weight="600">You delegate → Executes</text>
+  <text x="464" y="204" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12">Model + tool-calling harness.</text>
+  <text x="464" y="222" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12">Bounded to discrete tasks.</text>
+  <text x="464" y="250" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5">Model + Harness</text>
 
   <!-- Gen IV: Proactive Agent (High-Contrast Inverted Anchor) -->
-  <rect x="658" y="98" width="202" height="204" rx="3" fill="#111111"/>
+  <rect x="658" y="98" width="202" height="168" rx="3" fill="#111111"/>
   <text x="676" y="122" fill="#A1A1AA" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="11" font-weight="600">04  PERSISTENT</text>
-  <!-- Micro-diagram: Continuous autonomous orbit -->
-  <circle cx="696" cy="144" r="11" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-dasharray="16 5"/>
-  <circle cx="696" cy="144" r="3" fill="#FFFFFF"/>
-  <circle cx="707" cy="144" r="2.2" fill="#FFFFFF"/>
-  <line x1="714" y1="144" x2="736" y2="144" stroke="#A1A1AA" stroke-width="1.2"/>
-  <polygon points="734,141 740,144 734,147" fill="#A1A1AA"/>
-
-  <text x="676" y="182" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="17" font-weight="700">Proactive Agent</text>
-  <text x="676" y="208" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12" font-weight="600">Observes → Reasons →</text>
-  <text x="676" y="225" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12" font-weight="600">Initiates → Acts → Learns</text>
-  <text x="676" y="254" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="11.5">Always-on &amp; goal-driven.</text>
-  <text x="676" y="284" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5">Cloud VM + Memory</text>
+  <text x="676" y="150" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="17" font-weight="700">Proactive Agent</text>
+  <text x="676" y="176" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12" font-weight="600">Observes → Reasons →</text>
+  <text x="676" y="193" fill="#E4E4E7" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12" font-weight="600">Initiates → Acts → Learns</text>
+  <text x="676" y="220" fill="#A1A1AA" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="11.5">Always-on &amp; goal-driven.</text>
+  <text x="676" y="248" fill="#71717A" font-family="ui-monospace, 'SF Mono', Menlo, monospace" font-size="10.5">Cloud VM + Memory</text>
 
   <!-- Footer Hairline -->
-  <line x1="40" y1="322" x2="860" y2="322" stroke="#E4E4E7" stroke-width="1"/>
-  <text x="40" y="346" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12">The inflection between Gen III and Gen IV is who initiates the intelligence.</text>
+  <line x1="40" y1="284" x2="860" y2="284" stroke="#E4E4E7" stroke-width="1"/>
+  <text x="40" y="307" fill="#52525B" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', sans-serif" font-size="12">The inflection between Gen III and Gen IV is who initiates the intelligence.</text>
 </svg>
