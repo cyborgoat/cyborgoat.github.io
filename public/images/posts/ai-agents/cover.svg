@@ -1,0 +1,178 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" role="img" aria-labelledby="cover-title cover-desc">
+  <title id="cover-title">From On-Demand to Always-On: Proactive Personal AI Agents</title>
+  <desc id="cover-desc">Minimalist monochrome architectural editorial cover featuring a matte-black isometric monolith surrounded by concentric orbital rings, signal pathways, and fine hairline geometry.</desc>
+  <defs>
+    <!-- Subtle Monolith Gradients -->
+    <linearGradient id="mono-front" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#27272A"/>
+      <stop offset="55%" stop-color="#18181B"/>
+      <stop offset="100%" stop-color="#09090B"/>
+    </linearGradient>
+    <linearGradient id="mono-side" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#141416"/>
+      <stop offset="100%" stop-color="#050506"/>
+    </linearGradient>
+    <linearGradient id="mono-top" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3F3F46"/>
+      <stop offset="100%" stop-color="#18181B"/>
+    </linearGradient>
+    <!-- Soft Ground Shadow -->
+    <radialGradient id="ground-shadow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#111111" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#111111" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#111111" stop-opacity="0"/>
+    </radialGradient>
+    <!-- Halftone Dot Pattern for Orbital Band -->
+    <pattern id="halftone" width="8" height="8" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.95" fill="#111111" fill-opacity="0.32"/>
+      <circle cx="6" cy="6" r="0.7" fill="#111111" fill-opacity="0.2"/>
+    </pattern>
+    <!-- Clip paths to separate BACK arcs (behind monolith) and FRONT arcs (in front of monolith) -->
+    <clipPath id="clip-back">
+      <rect x="0" y="0" width="1600" height="450"/>
+    </clipPath>
+    <clipPath id="clip-front">
+      <rect x="0" y="450" width="1600" height="450"/>
+    </clipPath>
+    <clipPath id="clip-upper-back">
+      <rect x="0" y="0" width="1600" height="288"/>
+    </clipPath>
+    <clipPath id="clip-upper-front">
+      <rect x="0" y="288" width="1600" height="200"/>
+    </clipPath>
+    <clipPath id="clip-lower-back">
+      <rect x="0" y="500" width="1600" height="118"/>
+    </clipPath>
+    <clipPath id="clip-lower-front">
+      <rect x="0" y="618" width="1600" height="282"/>
+    </clipPath>
+  </defs>
+
+  <!-- Pure Editorial White Canvas -->
+  <rect width="1600" height="900" fill="#FFFFFF"/>
+
+  <!-- Subtle Ground Shadow beneath Monolith -->
+  <ellipse cx="788" cy="776" rx="145" ry="32" fill="url(#ground-shadow)"/>
+
+  <!-- ==================== BACKGROUND ORBITAL GEOMETRY ==================== -->
+
+  <!-- Vertical Meridians (Back) -->
+  <circle cx="800" cy="450" r="306" fill="none" stroke="#111111" stroke-width="1.25" stroke-dasharray="190 44 120 38 260 52"/>
+  <circle cx="800" cy="450" r="348" fill="none" stroke="#71717A" stroke-width="1" stroke-dasharray="6 7"/>
+
+  <!-- Diagonal Architectural Axis Lines -->
+  <line x1="420" y1="620" x2="1180" y2="280" stroke="#A1A1AA" stroke-width="0.9" stroke-dasharray="4 5"/>
+  <line x1="510" y1="220" x2="1090" y2="680" stroke="#D4D4D8" stroke-width="0.9" stroke-dasharray="3 6"/>
+  <line x1="310" y1="450" x2="1290" y2="450" stroke="#111111" stroke-width="1"/>
+
+  <!-- Main Equatorial Halftone Ring (Back Half) -->
+  <g clip-path="url(#clip-back)">
+    <path d="M 520 450 A 280 96 0 1 1 1080 450 A 280 96 0 1 1 520 450 Z M 552 450 A 248 84 0 1 0 1048 450 A 248 84 0 1 0 552 450 Z" fill="url(#halftone)" fill-rule="evenodd"/>
+    <ellipse cx="800" cy="450" rx="442" ry="148" fill="none" stroke="#71717A" stroke-width="1" stroke-dasharray="5 6"/>
+    <ellipse cx="800" cy="450" rx="418" ry="136" fill="none" stroke="#111111" stroke-width="1.35"/>
+    <ellipse cx="800" cy="450" rx="348" ry="114" fill="none" stroke="#111111" stroke-width="1.1"/>
+    <ellipse cx="800" cy="450" rx="280" ry="96" fill="none" stroke="#111111" stroke-width="1.2"/>
+    <ellipse cx="800" cy="450" rx="248" ry="84" fill="none" stroke="#71717A" stroke-width="0.95"/>
+    <ellipse cx="800" cy="450" rx="190" ry="64" fill="none" stroke="#111111" stroke-width="1.4"/>
+  </g>
+
+  <!-- Upper Orbital Ring (Back Half) -->
+  <g clip-path="url(#clip-upper-back)">
+    <ellipse cx="800" cy="288" rx="176" ry="54" fill="none" stroke="#111111" stroke-width="1.35"/>
+    <ellipse cx="800" cy="282" rx="176" ry="54" fill="none" stroke="#71717A" stroke-width="0.85" stroke-dasharray="4 4"/>
+  </g>
+
+  <!-- Lower Orbital Ring (Back Half) -->
+  <g clip-path="url(#clip-lower-back)">
+    <ellipse cx="800" cy="618" rx="176" ry="54" fill="none" stroke="#111111" stroke-width="1.25"/>
+  </g>
+
+  <!-- ==================== SCULPTURAL ISOMETRIC MONOLITH ==================== -->
+  <g>
+    <!-- Left Dark Side Face -->
+    <polygon points="710,162 752,184 752,786 710,762" fill="url(#mono-side)"/>
+    <!-- Front Main Face -->
+    <polygon points="752,184 892,138 892,738 752,786" fill="url(#mono-front)"/>
+    <!-- Top Beveled Face -->
+    <polygon points="710,162 848,118 892,138 752,184" fill="url(#mono-top)"/>
+    <!-- Crisp Architectural Edge Highlights -->
+    <polyline points="710,162 752,184 892,138" fill="none" stroke="#52525B" stroke-width="1.2"/>
+    <line x1="752" y1="184" x2="752" y2="786" stroke="#3F3F46" stroke-width="1.1"/>
+    <polygon points="710,162 848,118 892,138 892,738 752,786 710,762" fill="none" stroke="#09090B" stroke-width="1.4"/>
+  </g>
+
+  <!-- ==================== FOREGROUND ORBITAL GEOMETRY ==================== -->
+
+  <!-- Main Equatorial Rings (Front Half, wrapping cleanly across the monolith) -->
+  <g clip-path="url(#clip-front)">
+    <path d="M 520 450 A 280 96 0 1 1 1080 450 A 280 96 0 1 1 520 450 Z M 552 450 A 248 84 0 1 0 1048 450 A 248 84 0 1 0 552 450 Z" fill="url(#halftone)" fill-rule="evenodd"/>
+    <ellipse cx="800" cy="450" rx="442" ry="148" fill="none" stroke="#71717A" stroke-width="1" stroke-dasharray="5 6"/>
+    <ellipse cx="800" cy="450" rx="418" ry="136" fill="none" stroke="#111111" stroke-width="1.45"/>
+    <ellipse cx="800" cy="450" rx="348" ry="114" fill="none" stroke="#111111" stroke-width="1.15"/>
+    <ellipse cx="800" cy="450" rx="280" ry="96" fill="none" stroke="#111111" stroke-width="1.25"/>
+    <ellipse cx="800" cy="450" rx="248" ry="84" fill="none" stroke="#71717A" stroke-width="0.95"/>
+    <ellipse cx="800" cy="450" rx="190" ry="64" fill="none" stroke="#111111" stroke-width="1.5"/>
+    <!-- White inversion highlight where inner rings cross the dark monolith -->
+    <path d="M 710 499 A 190 64 0 0 0 892 500" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.9"/>
+    <path d="M 710 532 A 280 96 0 0 0 892 533" fill="none" stroke="#FFFFFF" stroke-width="1.1" stroke-opacity="0.72"/>
+    <path d="M 710 552 A 348 114 0 0 0 892 553" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-opacity="0.6"/>
+  </g>
+
+  <!-- Upper Orbital Ring (Front Half, crisp white hairline across monolith) -->
+  <g clip-path="url(#clip-upper-front)">
+    <ellipse cx="800" cy="288" rx="176" ry="54" fill="none" stroke="#111111" stroke-width="1.4"/>
+    <path d="M 710 334 A 176 54 0 0 0 892 334" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.92"/>
+  </g>
+
+  <!-- Lower Orbital Ring (Front Half, crisp white hairline across monolith) -->
+  <g clip-path="url(#clip-lower-front)">
+    <ellipse cx="800" cy="618" rx="176" ry="54" fill="none" stroke="#111111" stroke-width="1.35"/>
+    <path d="M 710 664 A 176 54 0 0 0 892 664" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-opacity="0.9"/>
+  </g>
+
+  <!-- ==================== PRECISION SIGNAL NODES & TICKS ==================== -->
+
+  <!-- Cardinal Signal Nodes on Main Equatorial Line -->
+  <circle cx="382" cy="450" r="5" fill="#111111"/>
+  <circle cx="1218" cy="450" r="5" fill="#111111"/>
+  <circle cx="520" cy="450" r="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.6"/>
+  <circle cx="1080" cy="450" r="4" fill="#FFFFFF" stroke="#111111" stroke-width="1.6"/>
+
+  <!-- Frequency Pulse Ticks along Horizontal Axis -->
+  <g stroke="#111111" stroke-width="1.1">
+    <line x1="448" y1="442" x2="448" y2="458"/>
+    <line x1="454" y1="436" x2="454" y2="464"/>
+    <line x1="460" y1="444" x2="460" y2="456"/>
+
+    <line x1="1140" y1="444" x2="1140" y2="456"/>
+    <line x1="1146" y1="436" x2="1146" y2="464"/>
+    <line x1="1152" y1="442" x2="1152" y2="458"/>
+  </g>
+
+  <!-- Orbital Satellite Nodes -->
+  <circle cx="566" cy="248" r="6.5" fill="#FFFFFF" stroke="#111111" stroke-width="1.6"/>
+  <circle cx="566" cy="248" r="2.6" fill="#111111"/>
+
+  <circle cx="1028" cy="246" r="4.5" fill="#111111"/>
+  <circle cx="1116" cy="306" r="3.5" fill="#111111"/>
+  <circle cx="654" cy="482" r="4.5" fill="#111111"/>
+  <circle cx="946" cy="482" r="4.5" fill="#111111"/>
+  <circle cx="574" cy="642" r="4" fill="#111111"/>
+  <circle cx="1140" cy="524" r="3.5" fill="#111111"/>
+
+  <!-- White Precision Crosshairs on Monolith & Rings -->
+  <g stroke="#FFFFFF" stroke-width="1.3">
+    <line x1="800" y1="334" x2="800" y2="350"/>
+    <line x1="800" y1="664" x2="800" y2="680"/>
+    <line x1="794" y1="582" x2="806" y2="582"/>
+    <line x1="800" y1="576" x2="800" y2="588"/>
+  </g>
+
+  <!-- Subtle Dark Registration Crosshairs -->
+  <g stroke="#111111" stroke-width="1.1">
+    <line x1="604" y1="612" x2="616" y2="612"/>
+    <line x1="610" y1="606" x2="610" y2="618"/>
+    <line x1="984" y1="612" x2="996" y2="612"/>
+    <line x1="990" y1="606" x2="990" y2="618"/>
+  </g>
+</svg>

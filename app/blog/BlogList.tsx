@@ -60,20 +60,40 @@ export default function BlogList({posts}: {posts: PostMetadata[]}) {
                 {pageCount > 1 && ` · Page ${page} of ${pageCount}`}
             </p>
             <ul className="border-t border-rule">
-                {visible.map((post) => (
-                    <li key={post.slug} className="border-b border-rule">
-                        <Link href={articlePath(post)} className="group grid gap-2 rounded-sm py-5 sm:grid-cols-[8rem_minmax(0,1fr)] sm:gap-5">
-                            <time className="meta-text sm:pt-1" dateTime={post.date}>{formatPostDate(post.date)}</time>
-                            <div>
-                                <h3 className="text-lg font-semibold leading-snug group-hover:text-brand">{post.title ?? post.slug}</h3>
-                                <p className="mt-1 max-w-2xl leading-relaxed text-muted-foreground">{post.excerpt ?? post.description}</p>
-                                {post.tags && post.tags.length > 0 && (
-                                    <p className="mt-2 break-words font-mono text-xs text-muted-foreground">{post.tags.join(" · ")}</p>
+                {visible.map((post) => {
+                    const coverImage = post.cover ?? post.thumbnail;
+                    return (
+                        <li key={post.slug} className="border-b border-rule">
+                            <Link
+                                href={articlePath(post)}
+                                className={`group grid gap-3 rounded-sm py-5 sm:gap-5 ${
+                                    coverImage
+                                        ? "sm:grid-cols-[8rem_minmax(0,1fr)_12rem] sm:items-start"
+                                        : "sm:grid-cols-[8rem_minmax(0,1fr)]"
+                                }`}
+                            >
+                                <time className="meta-text sm:pt-1" dateTime={post.date}>{formatPostDate(post.date)}</time>
+                                <div className="min-w-0">
+                                    <h3 className="text-lg font-semibold leading-snug group-hover:text-brand">{post.title ?? post.slug}</h3>
+                                    <p className="mt-1 max-w-2xl leading-relaxed text-muted-foreground">{post.excerpt ?? post.description}</p>
+                                    {post.tags && post.tags.length > 0 && (
+                                        <p className="mt-2 break-words font-mono text-xs text-muted-foreground">{post.tags.join(" · ")}</p>
+                                    )}
+                                </div>
+                                {coverImage && (
+                                    <div className="order-first aspect-[16/9] w-full overflow-hidden rounded-sm border border-rule bg-muted/30 sm:order-last">
+                                        <img
+                                            src={coverImage}
+                                            alt=""
+                                            loading="lazy"
+                                            className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
+                                        />
+                                    </div>
                                 )}
-                            </div>
-                        </Link>
-                    </li>
-                ))}
+                            </Link>
+                        </li>
+                    );
+                })}
             </ul>
             {pageCount > 1 && (
                 <nav aria-label="Archive pagination" className="mt-6 flex flex-wrap items-center gap-2">

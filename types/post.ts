@@ -7,6 +7,7 @@ export interface PostMetadata {
   tags?: string[];
   excerpt?: string;
   video?: string;
+  cover?: string;
   thumbnail?: string;
   slug: string;
   [key: string]: unknown;

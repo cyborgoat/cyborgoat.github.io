@@ -4,6 +4,7 @@ date: "2026-12-08"
 author: "Cyborgoat"
 authorImage: 'https://avatars.githubusercontent.com/u/44262838?v=4&size=64'
 tags: ["AI", "Agentic AI", "Personal Agents", "Proactive AI", "Architecture"]
+cover: "/images/posts/ai-agents/cover.svg"
 excerpt: "From OpenClaw's viral local-agent spark to five frontier labs shipping managed cloud-VM personal agents in 2026. A deep teardown of Gemini Tasks, Grok Bot, Meta Muse, OpenAI Dots, and Claude Duet—their capabilities, market reception, runtimes, and what comes next."
 ---
 

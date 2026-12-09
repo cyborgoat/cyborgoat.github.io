@@ -45,6 +45,15 @@ export default async function BlogDetailPage({params}: {params: Promise<{slug: s
                     <BlogTocMenu key={metadata.slug}/>
                 </aside>
                 <div className="mx-auto w-full min-w-0 max-w-[46rem] lg:col-start-1 lg:row-start-1">
+                    {metadata.cover && (
+                        <figure className="mb-8 overflow-hidden rounded-sm border border-rule bg-muted/20">
+                            <img
+                                src={metadata.cover}
+                                alt={metadata.title ?? "Article cover"}
+                                className="aspect-[16/9] w-full object-cover"
+                            />
+                        </figure>
+                    )}
                     <div id="post-content" className="break-words">
                         {metadata.video && <MarkdownMedia src={metadata.video} alt={metadata.title ?? "Post video"}/>}
                         <MarkdownRender content={content}/>
