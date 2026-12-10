@@ -63,6 +63,7 @@ export const projects: CatalogProject[] = [
         excerpt: "A Tauri v2 desktop quiz app for organizing and tracking learning through local JSON-based quizzes, with study goal tracking, attempt history, a mistake log, and integrated markdown notes — fully private, local-only data.",
         link: "https://github.com/cyborgoat/quizzy",
         tags: ["Tauri v2", "React", "Local-first"],
+        featuredExcerpt: "A private desktop quiz app with study goals, attempt history, and a mistake log.",
         logo: {
             url: "https://raw.githubusercontent.com/cyborgoat/quizzy/main/src-tauri/icons/128x128.png",
         },

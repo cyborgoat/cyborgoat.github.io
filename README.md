@@ -27,12 +27,12 @@ I lead a team working on language models and AI agents—building agent framewor
 | **[Arbor](https://github.com/cyborgoat/arbor)** | Local-first desktop learning workspace: map questions into a concept graph, attach notes and files, and track mastery offline (optional OpenAI-compatible AI). | Tauri v2, React, Learning, Local-first |
 | **[Skills Enhanced](https://github.com/cyborgoat/skills-enhanced)** | Installable Agent Skills for Claude Code, Codex, and compatible agents—PowerPoint, Altair charts, README writing, and product docs. | Agent Skills, CLI, Python, Docs |
 | **[Weekly Frontier](https://weekly-frontier.cyborgoat.com/)** | Weekly reading companion covering AI, technology, politics, finance, science, and business—collecting publisher feeds daily into concise, source-linked briefings with Atom/RSS feeds. | News, Automation, RSS, Markdown |
+| **[Quizzy](https://github.com/cyborgoat/quizzy)** | Local-only desktop quiz app for organizing study goals, attempt history, mistake logs, and integrated Markdown notes. | Tauri v2, React, Local-first |
 
 ### More Projects
 
 - **[Team Orbit](https://github.com/cyborgoat/teamorbit)** — Self-hosted collaboration backend (NestJS, Prisma + SQLite, JWT RBAC, Socket.io, React console, typed client) for ~100-member teams.
 - **[NTOPIA](https://github.com/cyborgoat/ntopia)** — Desktop team hub client for Team Orbit, plus offline todos, Markdown notes, and branded email composition (Tauri v2).
-- **[Quizzy](https://github.com/cyborgoat/quizzy)** — Local-only desktop quiz app for study goals, attempt history, mistake logs, and Markdown notes.
 - **[QuizHub](https://github.com/cyborgoat/quizhub)** — Curated multilingual quizzes and knowledge notes for Quizzy, with Atom feeds and JSON manifests.
 - **[mdmailer](https://github.com/cyborgoat/mdmailer)** — Node.js CLI converting Markdown into branded HTML emails, `.eml` files, and QR-coded PNG cards.
 - **[Nest](https://github.com/cyborgoat/nest)** — Local-first desktop knowledge workspace with retrieval-augmented chat over Markdown packs.
