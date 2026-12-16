@@ -1,0 +1,6 @@
+# Platform binaries come from optional dependencies. Skip fallback downloads.
+allowBuilds:
+  '@tailwindcss/oxide': false
+  esbuild: false
+  unrs-resolver: false
+  workerd: false
