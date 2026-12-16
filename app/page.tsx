@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import {ArrowRight} from "lucide-react";
+import {ArrowRight, ArrowUpRight, Mail} from "lucide-react";
 import Hero from "@/components/layout/Hero";
 import ProjectGrid from "@/components/layout/ProjectGrid";
 import {getAllPosts} from "@/lib/posts";
@@ -80,7 +80,7 @@ export default function HomePage() {
                     </ul>
                 </section>
             )}
-            <section id="about" className="grid gap-4 border-t border-foreground pt-9 md:grid-cols-[1fr_3fr] lg:pt-11" aria-labelledby="about-title">
+            <section id="about" className="grid gap-4 border-t border-foreground py-9 md:grid-cols-[1fr_3fr] lg:py-11" aria-labelledby="about-title">
                 <h2 id="about-title" className="section-title">About</h2>
                 <div className="max-w-[66ch] space-y-4 text-[1.0625rem] leading-[1.7]">
                     <p id="skills">
@@ -97,6 +97,20 @@ export default function HomePage() {
                         I studied physics at {drexel.displayName} and electrical and computer engineering at {cmu.displayName}.
                         Away from my desk, I like to ride my bike, make music, and play golf.
                     </p>
+                </div>
+            </section>
+            <section id="contact" className="grid items-baseline gap-2 border-t border-foreground pt-9 md:grid-cols-[1fr_3fr] md:gap-4 lg:pt-11" aria-labelledby="contact-title">
+                <h2 id="contact-title" className="section-title">Contact me</h2>
+                <div className="flex flex-wrap items-center gap-x-4">
+                    <a className="text-link text-lg" href={`mailto:${profile.email}`}>
+                        <Mail aria-hidden="true"/> {profile.email}
+                    </a>
+                    <span className="inline-flex items-center gap-1.5 text-muted-foreground">
+                        or via
+                        <a className="text-link text-lg" href={profile.linkedin}>
+                            LinkedIn <ArrowUpRight aria-hidden="true"/>
+                        </a>
+                    </span>
                 </div>
             </section>
         </div>

@@ -7,6 +7,7 @@ export const socialImage = "/images/ghibli_selfie.png";
 export const profile = {
     name: "Junxiao (Robert) Guo",
     portrait: "/junxiaog.jpeg",
+    email: "cyborgoat@outlook.com",
     github: "https://github.com/cyborgoat",
     linkedin: "https://linkedin.com/in/junxiaog",
     education: [
