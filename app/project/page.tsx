@@ -1,21 +1,23 @@
-import type {Metadata} from "next";
 import ProjectGrid from "@/components/layout/ProjectGrid";
 import {projects} from "@/data/projects";
+import {pageMetadata} from "@/lib/metadata";
 
-export const metadata: Metadata = {title: "Projects"};
+const description = "Desktop apps, tools for working with AI, and research experiments.";
+export const metadata = pageMetadata("/project", "Projects", description);
 
 export default function ProjectMainPage() {
+    const ordered = [...projects].sort((a, b) => Number(!!b.featuredExcerpt) - Number(!!a.featuredExcerpt));
+    const catalog = ordered.filter((project, index) => ordered.findIndex(p => p.link === project.link) === index);
+
     return (
-        <div className="project-shell page-spacing">
-            <header className="mb-7 sm:mb-10">
+        <div className="site-shell page-spacing">
+            <header className="mb-4 border-b-2 border-foreground pb-8">
                 <h1 className="page-title">Projects</h1>
-                <p className="mt-3 max-w-[65ch] leading-relaxed text-muted-foreground">
-                    Local-first apps, tools for working with AI, and research experiments.
-                </p>
+                <p className="mt-3 text-lg leading-relaxed text-muted-foreground">{description}</p>
             </header>
             <section aria-labelledby="project-index">
                 <h2 id="project-index" className="sr-only">Project index</h2>
-                <ProjectGrid projects={projects}/>
+                <ProjectGrid projects={catalog}/>
             </section>
         </div>
     );

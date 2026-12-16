@@ -2,7 +2,7 @@ import Image from "next/image";
 
 export default function MarkdownMedia({src = "", alt = ""}: { src?: string; alt?: string }) {
     if (!src) return null;
-    const isVideo = /\.(mp4|webm|mov)$/i.test(src) || src.includes("youtube.com") || src.includes("vimeo.com");
+    const isVideo = /\.(mp4|webm|mov)$/i.test(src) || src.includes("youtube.com") || src.includes("youtu.be") || src.includes("vimeo.com");
     const isGif = src.endsWith(".gif");
     // Local images: start with /, else treat as remote
     if (isVideo) {
@@ -19,7 +19,7 @@ export default function MarkdownMedia({src = "", alt = ""}: { src?: string; alt?
                         frameBorder="0"
                         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                         allowFullScreen
-                        className="rounded-lg"
+                        className="aspect-video h-auto w-full"
                     />
                 </div>
             );
@@ -35,7 +35,7 @@ export default function MarkdownMedia({src = "", alt = ""}: { src?: string; alt?
                         frameBorder="0"
                         allow="autoplay; fullscreen; picture-in-picture"
                         allowFullScreen
-                        className="rounded-lg"
+                        className="aspect-video h-auto w-full"
                     />
                 </div>
             );
@@ -56,8 +56,7 @@ export default function MarkdownMedia({src = "", alt = ""}: { src?: string; alt?
                 alt={alt}
                 width={800}
                 height={600}
-                className="rounded-lg my-6 mx-auto max-w-full h-auto"
-                style={{maxHeight: 400, objectFit: 'contain', width: 'auto'}}
+                className="mx-auto h-auto max-w-full object-contain"
             />
         );
     } else {
@@ -69,7 +68,7 @@ export default function MarkdownMedia({src = "", alt = ""}: { src?: string; alt?
             alt={alt}
             width={700}
             height={400}
-            className="rounded-lg object-contain mx-auto w-full h-auto"
+            className="mx-auto h-auto w-full object-contain"
         />
       </span>
         );

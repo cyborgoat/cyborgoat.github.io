@@ -19,7 +19,7 @@ export default function MarkdownCodeBlock({
     const isDark = mounted && resolvedTheme === "dark";
 
     return (
-        <div className="my-4 overflow-hidden rounded-[--radius] border border-border">
+        <div className="my-4 overflow-hidden rounded-md border border-border">
             {match?.[1] && (
                 <div className="flex items-center justify-between border-b border-border bg-muted px-4 py-1.5 font-mono text-[11px] uppercase tracking-[0.18em] text-muted-foreground">
                     {match[1]}
@@ -28,12 +28,13 @@ export default function MarkdownCodeBlock({
             <SyntaxHighlighter
                 style={isDark ? oneDark : oneLight}
                 language={match ? match[1] : undefined}
-                PreTag="div"
+                PreTag="pre"
                 customStyle={{
                     margin: 0,
                     borderRadius: 0,
                     fontSize: 14,
-                    background: isDark ? "#211C16" : "#F6F0E6",
+                    background: "var(--muted)",
+                    overflowX: "auto",
                 }}
                 codeTagProps={{style: {background: "transparent"}}}
             >

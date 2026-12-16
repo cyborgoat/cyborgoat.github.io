@@ -1,11 +1,11 @@
 {
-  "name": "Junxiao Guo",
-  "short_name": "Junxiao Guo",
-  "description": "AI Tech Leader and Senior Engineer portfolio.",
+  "name": "Junxiao (Robert) Guo",
+  "short_name": "Junxiao (Robert) Guo",
+  "description": "Junxiao (Robert) Guo writes about AI, learning, and the craft of building software.",
   "start_url": "/",
   "display": "standalone",
-  "background_color": "#FBF8F3",
-  "theme_color": "#FBF8F3",
+  "background_color": "#FAF9F6",
+  "theme_color": "#FAF9F6",
   "icons": [
     {
       "src": "/apple-touch-icon.png",

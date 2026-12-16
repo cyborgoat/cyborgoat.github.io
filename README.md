@@ -1,6 +1,6 @@
-# Junxiao Guo (`cyborgoat`) — Portfolio & Blog
+# Junxiao (Robert) Guo (`cyborgoat`) — Portfolio & Blog
 
-Source repository for **[cyborgoat.com](https://www.cyborgoat.com)** — the personal website, project catalog, and technical blog of **Junxiao Guo**, an AI developer and software engineer working on language models, AI agents, and everyday developer tools.
+Source for **[cyborgoat.com](https://www.cyborgoat.com)**, the personal website and technical blog of **Junxiao (Robert) Guo**.
 
 - **Live site:** [www.cyborgoat.com](https://www.cyborgoat.com)
 - **Writing:** [www.cyborgoat.com/blog](https://www.cyborgoat.com/blog) ([RSS feed](https://www.cyborgoat.com/rss.xml))
@@ -11,7 +11,9 @@ Source repository for **[cyborgoat.com](https://www.cyborgoat.com)** — the per
 
 ## About
 
-I lead a team working on language models and AI agents—building agent frameworks, optimizing models, and engineering practical AI workflows for everyday software. I work across the stack with **Python**, **TypeScript**, **Java**, and **Rust**, alongside **PostgreSQL** and **SQLite**, shipping desktop apps, web apps, and backend services.
+I’m Robert, a software engineer leading a team working on language models and AI agents. I learn by building things and write to find the gaps in my understanding.
+
+I want the tools I build to leave people more capable over time. I’m especially interested in how AI can help people understand a difficult idea, exercise their own judgment, and put what they’ve learned into practice.
 
 - **Education:** M.S. in Electrical & Computer Engineering, Carnegie Mellon University (CMU); B.S. in Physics, Drexel University.
 - **Contact:** [GitHub (@cyborgoat)](https://github.com/cyborgoat) · [LinkedIn (junxiaog)](https://linkedin.com/in/junxiaog)
@@ -24,24 +26,25 @@ I lead a team working on language models and AI agents—building agent framewor
 
 | Project | Description | Stack / Tags |
 | :--- | :--- | :--- |
-| **[Arbor](https://github.com/cyborgoat/arbor)** | Local-first desktop learning workspace: map questions into a concept graph, attach notes and files, and track mastery offline (optional OpenAI-compatible AI). | Tauri v2, React, Learning, Local-first |
-| **[Skills Enhanced](https://github.com/cyborgoat/skills-enhanced)** | Installable Agent Skills for Claude Code, Codex, and compatible agents—PowerPoint, Altair charts, README writing, and product docs. | Agent Skills, CLI, Python, Docs |
-| **[Weekly Frontier](https://weekly-frontier.cyborgoat.com/)** | Weekly reading companion covering AI, technology, politics, finance, science, and business—collecting publisher feeds daily into concise, source-linked briefings with Atom/RSS feeds. | News, Automation, RSS, Markdown |
-| **[Quizzy](https://github.com/cyborgoat/quizzy)** | Local-only desktop quiz app for organizing study goals, attempt history, mistake logs, and integrated Markdown notes. | Tauri v2, React, Local-first |
+| **[Beam](https://beam.x21labs.com/)** | A keyboard-first launcher for apps, files, and folders on macOS and Windows. | Tauri, Rust, React, TypeScript |
+| **[Finch](https://github.com/cyborgoat/finch)** | Record conversations, identify speakers, and turn transcripts into Markdown notes. | Tauri, Rust, React, Ollama |
+| **[Arbor](https://github.com/cyborgoat/arbor)** | Map what you need to learn, connect concepts, and track your understanding. | Tauri, React, SQLite |
+| **[Weekly Frontier](https://weekly-frontier.cyborgoat.com/)** | Weekly briefings on AI and other fields, with links to the original reporting. | Python, Next.js, RSS, Atom |
 
 ### More Projects
 
-- **[Team Orbit](https://github.com/cyborgoat/teamorbit)** — Self-hosted collaboration backend (NestJS, Prisma + SQLite, JWT RBAC, Socket.io, React console, typed client) for ~100-member teams.
-- **[NTOPIA](https://github.com/cyborgoat/ntopia)** — Desktop team hub client for Team Orbit, plus offline todos, Markdown notes, and branded email composition (Tauri v2).
-- **[QuizHub](https://github.com/cyborgoat/quizhub)** — Curated multilingual quizzes and knowledge notes for Quizzy, with Atom feeds and JSON manifests.
-- **[mdmailer](https://github.com/cyborgoat/mdmailer)** — Node.js CLI converting Markdown into branded HTML emails, `.eml` files, and QR-coded PNG cards.
-- **[Nest](https://github.com/cyborgoat/nest)** — Local-first desktop knowledge workspace with retrieval-augmented chat over Markdown packs.
-- **[Finch](https://github.com/cyborgoat/finch)** — Local voice transcription app using Qwen3-ASR-1.7B with FastAPI, TanStack Start, speaker diarization, and voiceprint profiles.
-- **[Cubicles](https://github.com/cyborgoat/cubicles)** — Python agent workbench with persistent sessions, inspectable workflows, explicit tool approvals, and CLI/web interfaces.
-- **[Curated RSS Feeds](https://github.com/cyborgoat/curated-rss-feeds)** — Subject-browsable public RSS/Atom/RDF catalog with OPML downloads.
-- **[Swarm](https://github.com/cyborgoat/swarm)** — CLI-based agent for web browsing, automation, and deep research with LLM integration.
-- **[AOD-DC-Net](https://github.com/cyborgoat/AOD-DC-Net)** — End-to-end image dehazing with a lightweight CNN and dark channel prior.
-- **[Omnichat](https://github.com/cyborgoat/omnichat)** — Multi-provider AI chat application.
+- **[Skills Enhanced](https://github.com/cyborgoat/skills-enhanced)** — Install individual skills for Claude Code, Codex, and compatible agents to build editable PowerPoint decks, plot data with Altair, or write READMEs and product documentation.
+- **[Team Orbit](https://github.com/cyborgoat/teamorbit)** — A self-hosted backend for small teams to share news, organize events, and discuss ideas.
+- **[NTOPIA](https://github.com/cyborgoat/ntopia)** — Follow Team Orbit announcements and discussions from the desktop.
+- **[Quizzy](https://github.com/cyborgoat/quizzy)** — Practice quizzes from a local folder, set study goals, and review mistakes alongside Markdown notes.
+- **[QuizHub](https://github.com/cyborgoat/quizhub)** — A collection of quizzes and study notes in English, Simplified Chinese, and Spanish.
+- **[mdmailer](https://github.com/cyborgoat/mdmailer)** — Turn Markdown into branded newsletters and invitations with a CLI or an agent skill.
+- **[Nest](https://github.com/cyborgoat/nest)** — Read and edit Markdown knowledge packs in a local vault.
+- **[Cubicles](https://github.com/cyborgoat/cubicles)** — A workbench for guiding AI agents from the terminal or web.
+- **[Curated RSS Feeds](https://github.com/cyborgoat/curated-rss-feeds)** — Browse public RSS, Atom, and RDF feeds by subject and language.
+- **[Swarm](https://github.com/cyborgoat/swarm)** — Guide a browser from the command line, search the web, and analyze sources with a language model.
+- **[AOD-DC-Net: End-to-end Image Dehazing](https://github.com/cyborgoat/AOD-DC-Net)** — Remove haze from images with a lightweight convolutional network and a dark channel prior.
+- **[Omnichat](https://github.com/cyborgoat/omnichat)** — Chat with models from multiple providers in a browser or desktop app.
 
 Full catalog metadata lives in [data/projects.ts](data/projects.ts).
 
@@ -63,7 +66,7 @@ Topics covered:
 ## Tech Stack & Structure
 
 - **Framework:** Next.js 16 (App Router, static export to `out/`), React 19, TypeScript
-- **Styling & UI:** Tailwind CSS v4, Radix UI / shadcn UI, Geist font, `next-themes`
+- **Styling & UI:** Tailwind CSS v4, Radix UI / shadcn UI, Newsreader and Geist fonts, `next-themes`
 - **Content Pipeline:** `gray-matter`, `react-markdown`, `remark-gfm`, `remark-math`, `rehype-katex`, `rehype-raw`, `mermaid`, `react-syntax-highlighter`
 - **Hosting:** Cloudflare Pages (`wrangler.toml`, deployed via [.github/workflows/deploy.yml](.github/workflows/deploy.yml))
 
@@ -84,23 +87,18 @@ Topics covered:
 
 ## Local Development
 
-Requires **Node.js 22+** (matching CI in [.github/workflows/deploy.yml](.github/workflows/deploy.yml)). Run commands from the repository root:
+Use **Node.js 26** and **pnpm 12.28.0** from the repository root.
 
 ```bash
-npm ci
-npm run dev
+pnpm install --frozen-lockfile
+pnpm dev
 ```
 
-Available scripts from [package.json](package.json):
+Run `pnpm lint` to check the code and `pnpm build` to generate the static export in `out/`.
 
-```bash
-npm run dev           # Start local dev server (Next.js + Turbopack)
-npm run lint          # Run ESLint across the repository
-npm run build         # Generate static export in out/
-npm run pages:deploy  # Build and deploy out/ to Cloudflare Pages via Wrangler
-```
+### Deployment
 
-Pushes to `main` automatically build and deploy `out/` to Cloudflare Pages via GitHub Actions.
+Pushes to `main` automatically build and deploy the site to Cloudflare Pages via GitHub Actions. To publish manually with Wrangler, run `pnpm pages:deploy` with Cloudflare credentials. This command builds and publishes the production site.
 
 ---
 

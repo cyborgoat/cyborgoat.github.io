@@ -1,79 +1,36 @@
-import type {Metadata} from "next";
+import type {Metadata, Viewport} from "next";
+import localFont from "next/font/local";
 import {GeistSans} from "geist/font/sans";
 import {GeistMono} from "geist/font/mono";
 import "./globals.css";
 
-import {profile, rssPath, siteUrl} from "@/data/site";
+import {profile, role, siteUrl, socialImage, summary} from "@/data/site";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
 import {ThemeProvider} from "@/components/theme-provider";
 
-const role = "AI Tech Leader & Senior Engineer";
-const socialTitle = `${profile.name} - ${role}`;
-const summary = "AI Tech Leader with 7+ years of experience in Large Language Models (LLMs), AI Agents, and full-stack development";
-const description = `${summary}. Leading a team of 20+ engineers from top global universities.`;
-const socialImage = "/images/ghibli_selfie.png";
+const newsreader = localFont({
+    src: "./fonts/newsreader.woff2",
+    variable: "--font-newsreader",
+    weight: "200 800",
+    display: "swap",
+    adjustFontFallback: "Times New Roman",
+});
+
+export const viewport: Viewport = {
+    themeColor: [
+        {media: "(prefers-color-scheme: light)", color: "#faf9f6"},
+        {media: "(prefers-color-scheme: dark)", color: "#151514"},
+    ],
+};
 
 export const metadata: Metadata = {
-    title: {
-        default: profile.name,
-        template: `%s | ${profile.name}`
-    },
-    description: description,
-    keywords: [
-        profile.name,
-        "AI Tech Leader",
-        "Large Language Models",
-        "LLM",
-        "AI Agents",
-        "Machine Learning",
-        "Full Stack Development",
-        "Python",
-        "React",
-        "Next.js",
-        "TypeScript",
-        "Carnegie Mellon University",
-        "AI Engineer",
-        "Tech Leadership"
-    ],
-    authors: [{name: profile.name}],
+    metadataBase: new URL(siteUrl),
+    title: {default: profile.name, template: `%s | ${profile.name}`},
+    manifest: "/manifest.json",
     creator: profile.name,
     publisher: profile.name,
-    formatDetection: {
-        email: false,
-        address: false,
-        telephone: false,
-    },
-    metadataBase: new URL(siteUrl),
-    alternates: {
-        canonical: '/',
-        types: {
-            'application/rss+xml': rssPath,
-        },
-    },
-    openGraph: {
-        type: 'website',
-        locale: 'en_US',
-        url: siteUrl,
-        title: socialTitle,
-        description,
-        siteName: `${profile.name} Portfolio`,
-        images: [
-            {
-                url: socialImage,
-                width: 1200,
-                height: 630,
-                alt: `${profile.name} - AI Tech Leader`,
-            },
-        ],
-    },
-    twitter: {
-        card: 'summary_large_image',
-        title: socialTitle,
-        description: `${summary}.`,
-        images: [socialImage],
-        creator: '@cyborgoat',
-    },
+    formatDetection: {email: false, address: false, telephone: false},
     robots: {
         index: true,
         follow: true,
@@ -87,18 +44,11 @@ export const metadata: Metadata = {
     },
 };
 
-export default function RootLayout({
-                                       children,
-                                   }: {
-    children: React.ReactNode;
-}) {
+export default function RootLayout({children}: {children: React.ReactNode}) {
     return (
-        <html lang="en" data-scroll-behavior="smooth" className={`${GeistSans.variable} ${GeistMono.variable}`} suppressHydrationWarning>
+        <html lang="en" data-scroll-behavior="smooth" suppressHydrationWarning
+              className={`${GeistSans.variable} ${GeistMono.variable} ${newsreader.variable}`}>
         <head>
-            <link rel="manifest" href="/manifest.json"/>
-            <meta name="theme-color" content="#F8F2E8" media="(prefers-color-scheme: light)"/>
-            <meta name="theme-color" content="#11131A" media="(prefers-color-scheme: dark)"/>
-
             {/* Structured Data for Person */}
             <script
                 type="application/ld+json"

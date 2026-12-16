@@ -1,12 +1,13 @@
 "use client";
 
 import {useRef, useState} from "react";
+import Image from "next/image";
 import Link from "next/link";
 import {Search} from "lucide-react";
 import {Button} from "@/components/ui/button";
 import {InputGroup, InputGroupAddon, InputGroupInput} from "@/components/ui/input-group";
 import {NativeSelect} from "@/components/ui/native-select";
-import {articlePath, formatPostDate} from "@/lib/post-display";
+import {articlePath, formatPostDate, postExcerpt, postImage} from "@/lib/post-display";
 import type {PostMetadata} from "@/types/post";
 
 const postsPerPage = 6;
@@ -61,35 +62,21 @@ export default function BlogList({posts}: {posts: PostMetadata[]}) {
             </p>
             <ul className="border-t border-rule">
                 {visible.map((post) => {
-                    const coverImage = post.cover ?? post.thumbnail;
+                    const image = postImage(post);
+                    const excerpt = postExcerpt(post);
+                    const date = formatPostDate(post.date);
                     return (
                         <li key={post.slug} className="border-b border-rule">
-                            <Link
-                                href={articlePath(post)}
-                                className={`group grid gap-3 rounded-sm py-5 sm:gap-5 ${
-                                    coverImage
-                                        ? "sm:grid-cols-[8rem_minmax(0,1fr)_12rem] sm:items-start"
-                                        : "sm:grid-cols-[8rem_minmax(0,1fr)]"
-                                }`}
-                            >
-                                <time className="meta-text sm:pt-1" dateTime={post.date}>{formatPostDate(post.date)}</time>
-                                <div className="min-w-0">
-                                    <h3 className="text-lg font-semibold leading-snug group-hover:text-brand">{post.title ?? post.slug}</h3>
-                                    <p className="mt-1 max-w-2xl leading-relaxed text-muted-foreground">{post.excerpt ?? post.description}</p>
-                                    {post.tags && post.tags.length > 0 && (
-                                        <p className="mt-2 break-words font-mono text-xs text-muted-foreground">{post.tags.join(" · ")}</p>
-                                    )}
+                            <Link href={articlePath(post)}
+                                  className="group grid gap-3 py-7 md:grid-cols-[8rem_minmax(0,1fr)_20%] md:gap-6">
+                                {date && <time className="meta-text md:pt-1" dateTime={post.date}>{date}</time>}
+                                <div className="min-w-0 md:col-start-2">
+                                    <h3 className="headline text-[clamp(1.6rem,2.5vw,2rem)] group-hover:text-brand">{post.title || post.slug}</h3>
+                                    {excerpt && <p className="mt-2 leading-relaxed text-muted-foreground">{excerpt}</p>}
+                                    {!!post.tags?.length && <p className="meta-text mt-3">{post.tags.join(" · ")}</p>}
                                 </div>
-                                {coverImage && (
-                                    <div className="order-first aspect-[16/9] w-full overflow-hidden rounded-sm border border-rule bg-muted/30 sm:order-last">
-                                        <img
-                                            src={coverImage}
-                                            alt=""
-                                            loading="lazy"
-                                            className="h-full w-full object-cover transition-transform duration-300 group-hover:scale-[1.02]"
-                                        />
-                                    </div>
-                                )}
+                                {image && <Image src={image} width={400} height={225} alt=""
+                                                 className="h-auto max-h-60 w-full object-contain object-left md:max-h-36 md:object-right"/>}
                             </Link>
                         </li>
                     );
