@@ -11,9 +11,9 @@ Source for **[cyborgoat.com](https://www.cyborgoat.com)**, the personal website 
 
 ## About
 
-I’m Robert, a software engineer leading a team working on language models and AI agents. I learn by building things and write to find the gaps in my understanding.
+I’m Robert, an AI team lead and independent builder. My background is in AI algorithm research. I lead a team working on language models and AI agents, and I write about what I learn by building software.
 
-I want the tools I build to leave people more capable over time. I’m especially interested in how AI can help people understand a difficult idea, exercise their own judgment, and put what they’ve learned into practice.
+I run [x21labs](https://www.x21labs.com/), my independent software lab. I build Beam and Finch to help people spend less time on repetitive tasks and dig deeper into questions they care about.
 
 - **Education:** M.S. in Electrical & Computer Engineering, Carnegie Mellon University (CMU); B.S. in Physics, Drexel University.
 - **Contact:** [GitHub (@cyborgoat)](https://github.com/cyborgoat) · [LinkedIn (junxiaog)](https://linkedin.com/in/junxiaog)
@@ -26,10 +26,10 @@ I want the tools I build to leave people more capable over time. I’m especiall
 
 | Project | Description | Stack / Tags |
 | :--- | :--- | :--- |
-| **[Beam](https://beam.x21labs.com/)** | A keyboard-first launcher for apps, files, and folders on macOS and Windows. | Tauri, Rust, React, TypeScript |
-| **[Finch](https://github.com/cyborgoat/finch)** | Record conversations, identify speakers, and turn transcripts into Markdown notes. | Tauri, Rust, React, Ollama |
-| **[Arbor](https://github.com/cyborgoat/arbor)** | Map what you need to learn, connect concepts, and track your understanding. | Tauri, React, SQLite |
-| **[Weekly Frontier](https://weekly-frontier.cyborgoat.com/)** | Weekly briefings on AI and other fields, with links to the original reporting. | Python, Next.js, RSS, Atom |
+| **[Beam](https://beam.x21labs.com/)** | Find a file and open it or copy its path in a few keystrokes. | Tauri, Rust, React, TypeScript |
+| **[Finch](https://finch.x21labs.com/)** | Check a decision against the recording and turn the conversation into Markdown notes. | Tauri, Rust, React, Ollama |
+| **[Arbor](https://github.com/cyborgoat/arbor)** | Use questions and feedback to find gaps in your understanding. | Tauri, React, SQLite |
+| **[Weekly Frontier](https://weekly-frontier.cyborgoat.com/)** | Catch up on the week’s news and follow each story back to its source. | Python, Next.js, RSS, Atom |
 
 ### More Projects
 

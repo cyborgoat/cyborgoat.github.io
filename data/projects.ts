@@ -16,26 +16,26 @@ export interface CatalogProject {
 export const projects: CatalogProject[] = [
     {
         title: "Beam",
-        excerpt: "Press a shortcut to open apps, find files and folders, or launch a terminal on macOS and Windows. Quicklinks let you search favorite sites by name, and plugins add new commands.",
+        excerpt: "Find a file, copy its path, or open its folder in a terminal without leaving the keyboard. Beam also launches apps and runs plugin commands on macOS and Windows.",
         link: "https://beam.x21labs.com/",
         tags: ["Tauri", "Rust", "React", "TypeScript"],
-        featuredExcerpt: "A keyboard-first launcher for apps, files, and folders on macOS and Windows.",
+        featuredExcerpt: "Find a file and open it or copy its path in a few keystrokes.",
         logo: {url: "/images/projects/beam.png"},
     },
     {
         title: "Finch",
-        excerpt: "Record microphone and system audio or import a file. Finch stores recordings and separates speakers locally. Transcribe audio and generate notes from custom templates using your chosen APIs or a local Ollama setup.",
-        link: "https://github.com/cyborgoat/finch",
+        excerpt: "Record or import a conversation, jump from a transcript to the original audio, and export editable Markdown notes. Finch separates speakers on your device. You choose local or remote models for transcription and generated notes.",
+        link: "https://finch.x21labs.com/",
         tags: ["Tauri", "Rust", "React", "Ollama"],
-        featuredExcerpt: "Record conversations, identify speakers, and turn transcripts into Markdown notes.",
+        featuredExcerpt: "Check a decision against the recording and turn the conversation into Markdown notes.",
         logo: {url: "/images/projects/finch.png"},
     },
     {
         title: "Arbor",
-        excerpt: "Start with a question and map the concepts behind it. Keep notes and files on your device, track mastery, and optionally use AI to suggest prerequisites and assess your answers.",
+        excerpt: "Start with a question, map the concepts behind it, and test your understanding. Review feedback on your answers to decide what to practice next.",
         link: "https://github.com/cyborgoat/arbor",
         tags: ["Tauri", "React", "SQLite"],
-        featuredExcerpt: "Map what you need to learn, connect concepts, and track your understanding.",
+        featuredExcerpt: "Use questions and feedback to find gaps in your understanding.",
         logo: {
             url: "/images/projects/arbor.png",
         },
@@ -45,7 +45,7 @@ export const projects: CatalogProject[] = [
         excerpt: "Follow AI, technology, politics, finance, science, and business through weekly briefings. Browse by topic, open the original reporting, or subscribe via RSS or Atom.",
         link: weeklyFrontierUrl,
         tags: ["Python", "Next.js", "RSS", "Atom"],
-        featuredExcerpt: "Weekly briefings on AI and other fields, with links to the original reporting.",
+        featuredExcerpt: "Catch up on the week’s news and follow each story back to its source.",
         logo: {
             url: "/images/projects/weekly-frontier-logo.png",
             darkUrl: "/images/projects/weekly-frontier-logo-dark.png",

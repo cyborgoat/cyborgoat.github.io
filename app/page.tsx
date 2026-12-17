@@ -85,18 +85,26 @@ export default function HomePage() {
                 <div className="max-w-[66ch] space-y-4 text-[1.0625rem] leading-[1.7]">
                     <p id="skills">
                         I love taking a complicated system apart until I can explain how it works.
-                        Sometimes the most useful thing someone can do for me is ask a question
-                        that makes me reconsider something I thought I understood. I try to bring
-                        that same curiosity to the way I lead my team.
-                    </p>
-                    <p>
-                        If AI helps me solve a problem today, I want to be better equipped to tackle
-                        the next one on my own. That’s the standard I try to hold my own software to.
+                        Sometimes a single question exposes a gap in what I thought I understood.
+                        I try to bring that same curiosity to the way I lead my team.
                     </p>
                     <p id="background">
-                        I studied physics at {drexel.displayName} and electrical and computer engineering at {cmu.displayName}.
-                        Away from my desk, I like to ride my bike, make music, and play golf.
+                        I studied physics at {drexel.displayName} and earned my master’s degree in electrical
+                        and computer engineering at {cmu.displayName}. At CMU, I took courses in natural language
+                        processing, machine learning, and deep learning alongside software engineering,
+                        computer networks, computer systems, and distributed systems.
                     </p>
+                    <p>
+                        Research taught me to ask better questions. Building software lets me explore them.
+                        Here’s one I keep coming back to. What would you investigate if a day’s work took ten minutes?
+                    </p>
+                    <p>
+                        Imagine reviewing a dozen interviews. If I can jump straight to the moments when people
+                        hesitated, I have time to look for a pattern and listen again to see if my hunch holds up.
+                        That’s what human agency means to me. A good tool gives me more room to think and a way
+                        to check my own conclusions.
+                    </p>
+                    <p>Away from my desk, I like to ride my bike, make music, and play golf.</p>
                 </div>
             </section>
             <section id="contact" className="grid items-baseline gap-2 border-t border-foreground pt-9 md:grid-cols-[1fr_3fr] md:gap-4 lg:pt-11" aria-labelledby="contact-title">

@@ -1,7 +1,8 @@
 export const siteUrl = "https://www.cyborgoat.com";
 export const rssPath = "/rss.xml";
 export const weeklyFrontierUrl = "https://weekly-frontier.cyborgoat.com/";
-export const role = "Software engineer and AI team lead";
+export const x21labsUrl = "https://www.x21labs.com/";
+export const role = "AI team lead and independent builder";
 export const socialImage = "/images/ghibli_selfie.png";
 
 export const profile = {
@@ -24,4 +25,4 @@ export const profile = {
     ],
 };
 
-export const summary = `${profile.name} is a software engineer and AI team lead who writes about how technology can help people learn, exercise their own judgment, and put ideas into practice.`;
+export const summary = `${profile.name} is an AI team lead and independent builder with a background in AI algorithm research. He writes about AI and runs x21labs.`;

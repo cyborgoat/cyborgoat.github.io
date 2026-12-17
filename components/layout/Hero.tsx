@@ -1,7 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import {ArrowDown, ArrowRight} from "lucide-react";
-import {profile, role} from "@/data/site";
+import {profile, role, x21labsUrl} from "@/data/site";
 
 export default function Hero() {
     return (
@@ -19,10 +19,17 @@ export default function Hero() {
             <Image src={profile.portrait} alt={profile.name} width={460} height={460} preload
                    className="size-20 rounded-full object-cover sm:row-span-2 sm:size-36 lg:size-44"/>
             <div className="col-span-2 sm:col-span-1">
-                <p className="max-w-[60ch] text-[1.0625rem] leading-[1.65] text-muted-foreground md:text-lg">
-                    I learn by building things and write to find the gaps in my understanding.
-                    I lead a team working on language models and AI agents. What excites me most is how AI can help people think for themselves and act on their ideas.
-                </p>
+                <div className="max-w-[60ch] space-y-3 text-[1.0625rem] leading-[1.65] text-muted-foreground md:text-lg">
+                    <p>
+                        My background is in AI algorithm research. Today I lead a team working on language models
+                        and AI agents. I learn by building things and write to find the gaps in my understanding.
+                    </p>
+                    <p>
+                        I also run <a href={x21labsUrl} className="text-brand underline underline-offset-4">x21labs</a>,
+                        the independent software lab behind Beam and Finch. I build tools that cut down on
+                        repetitive work and help people uncover insights they might otherwise miss.
+                    </p>
+                </div>
                 <div className="mt-3 flex flex-wrap gap-x-6">
                     <Link href="/blog" className="text-link">Writing <ArrowRight aria-hidden="true"/></Link>
                     <a href="#projects" className="text-link">Selected projects <ArrowDown aria-hidden="true"/></a>

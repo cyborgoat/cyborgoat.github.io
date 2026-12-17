@@ -2,7 +2,7 @@ import ProjectGrid from "@/components/layout/ProjectGrid";
 import {projects} from "@/data/projects";
 import {pageMetadata} from "@/lib/metadata";
 
-const description = "Desktop apps, tools for working with AI, and research experiments.";
+const description = "I build Beam and Finch at x21labs. My other projects include study tools, AI agents, and experiments in machine learning.";
 export const metadata = pageMetadata("/project", "Projects", description);
 
 export default function ProjectMainPage() {
