@@ -89,10 +89,9 @@ export default function HomePage() {
                         I try to bring that same curiosity to the way I lead my team.
                     </p>
                     <p id="background">
+                        My background spans physics, AI research, and software engineering.
                         I studied physics at {drexel.displayName} and earned my master’s degree in electrical
-                        and computer engineering at {cmu.displayName}. At CMU, I took courses in natural language
-                        processing, machine learning, and deep learning alongside software engineering,
-                        computer networks, computer systems, and distributed systems.
+                        and computer engineering at {cmu.displayName}.
                     </p>
                     <p>
                         Research taught me to ask better questions. Building software lets me explore them.
@@ -104,7 +103,10 @@ export default function HomePage() {
                         That’s what human agency means to me. A good tool gives me more room to think and a way
                         to check my own conclusions.
                     </p>
-                    <p>Away from my desk, I like to ride my bike, make music, and play golf.</p>
+                    <p>
+                        Away from my desk, I play tennis and golf, ride my bike, and make music.
+                        I play guitar, and I’m into vinyl records.
+                    </p>
                 </div>
             </section>
             <section id="contact" className="grid items-baseline gap-2 border-t border-foreground pt-9 md:grid-cols-[1fr_3fr] md:gap-4 lg:pt-11" aria-labelledby="contact-title">
